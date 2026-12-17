@@ -1,0 +1,2427 @@
+{
+ "summary": {
+  "seed": 0,
+  "num_blocks": 400,
+  "rows_read": 24812,
+  "pool": 24798,
+  "uploaders": 9217,
+  "max_per_uploader": 156,
+  "least_dim": {
+   "2048-4096": 15017,
+   "1024-2048": 7587,
+   "4096+": 55,
+   "768-1024": 2139
+  },
+  "aspect_bucket": {
+   "13-18": 9478,
+   "13-19": 9766,
+   "19-13": 3035,
+   "9-7": 1430,
+   "18-13": 399,
+   "7-9": 690
+  },
+  "portrait": 4864
+ },
+ "blocks": [
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00049-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392491-1-c000.parquet",
+   "row_group": 39,
+   "rows": 28,
+   "eligible": 28
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00092-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592966-1-c000.parquet",
+   "row_group": 40,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00008-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300197-1-c000.parquet",
+   "row_group": 22,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00039-tid-5903259773930514604-902acc50-d2ab-4304-9dc9-979e5d09c0b7-156181-1-c000.parquet",
+   "row_group": 22,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00109-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530603-1-c000.parquet",
+   "row_group": 43,
+   "rows": 37,
+   "eligible": 37
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00053-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602374-1-c000.parquet",
+   "row_group": 19,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "1/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00025-tid-2868833808659829586-baea9d6f-5f57-40a4-854d-42216730aaf7-96590-1-c000.parquet",
+   "row_group": 22,
+   "rows": 133,
+   "eligible": 133
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00026-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473824-1-c000.parquet",
+   "row_group": 41,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00040-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300225-1-c000.parquet",
+   "row_group": 10,
+   "rows": 51,
+   "eligible": 51
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00018-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473835-1-c000.parquet",
+   "row_group": 8,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00013-tid-1076385374096148994-4fdb5d99-3318-4441-b097-ca1d3ad718e4-1014310-1-c000.parquet",
+   "row_group": 5,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00145-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008873-1-c000.parquet",
+   "row_group": 4,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00021-tid-3040915578319674916-a268b74f-42bc-49c9-81d2-70ff18634e97-551587-1-c000.parquet",
+   "row_group": 31,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00224-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008857-1-c000.parquet",
+   "row_group": 6,
+   "rows": 35,
+   "eligible": 35
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00206-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602458-1-c000.parquet",
+   "row_group": 17,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00076-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392531-1-c000.parquet",
+   "row_group": 5,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00007-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309097-1-c000.parquet",
+   "row_group": 7,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=9-7/part-00003-tid-5141368735902203671-3d3f664a-a6ac-4fd5-99b8-0d0e13c6d9b4-67416-1-c000.parquet",
+   "row_group": 34,
+   "rows": 137,
+   "eligible": 137
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00049-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530495-1-c000.parquet",
+   "row_group": 1,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00039-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392521-1-c000.parquet",
+   "row_group": 31,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "9/least_dim_range=1024-2048/aspect_ratio_bucket=18-13/part-00000-tid-4378439356997697001-9ee41e0e-be27-4036-95bb-00d19b782359-654747-1-c000.parquet",
+   "row_group": 30,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00121-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008765-1-c000.parquet",
+   "row_group": 3,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00066-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300235-1-c000.parquet",
+   "row_group": 20,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "5/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00014-tid-4470049379494607969-d0f679b6-9468-47c0-9404-d69daf22355a-379349-1-c000.parquet",
+   "row_group": 29,
+   "rows": 132,
+   "eligible": 132
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00055-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008734-1-c000.parquet",
+   "row_group": 20,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00087-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602390-1-c000.parquet",
+   "row_group": 34,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00024-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392480-1-c000.parquet",
+   "row_group": 1,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00098-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473890-1-c000.parquet",
+   "row_group": 28,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00157-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482486-1-c000.parquet",
+   "row_group": 16,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00002-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309098-1-c000.parquet",
+   "row_group": 16,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00113-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521399-1-c000.parquet",
+   "row_group": 30,
+   "rows": 19,
+   "eligible": 19
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00048-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225225-1-c000.parquet",
+   "row_group": 18,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00177-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530464-1-c000.parquet",
+   "row_group": 24,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00053-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225251-1-c000.parquet",
+   "row_group": 9,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00017-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521312-1-c000.parquet",
+   "row_group": 38,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00036-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399881-1-c000.parquet",
+   "row_group": 43,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00036-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530499-1-c000.parquet",
+   "row_group": 36,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "5/least_dim_range=1024-2048/aspect_ratio_bucket=9-7/part-00003-tid-1265552724802953410-f0a86ab3-c8ed-43f0-b3fe-2781609b2506-387111-1-c000.parquet",
+   "row_group": 5,
+   "rows": 127,
+   "eligible": 127
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00046-tid-7379811843206845736-8a35d7fd-6b4f-48a4-ab07-aeaf4ed846cc-111071-1-c000.parquet",
+   "row_group": 25,
+   "rows": 58,
+   "eligible": 58
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00237-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008761-1-c000.parquet",
+   "row_group": 12,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "8/least_dim_range=4096+/aspect_ratio_bucket=13-19/part-00003-tid-8657951236189642404-2f4be659-08df-4f46-9465-2e8d3c10276e-636912-1-c000.parquet",
+   "row_group": 16,
+   "rows": 12,
+   "eligible": 12
+  },
+  {
+   "file": "7/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00024-tid-3435423059858473309-421c7452-1cdf-426f-88b4-f8ede2fbedae-510989-1-c000.parquet",
+   "row_group": 30,
+   "rows": 144,
+   "eligible": 144
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00020-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225173-1-c000.parquet",
+   "row_group": 31,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00054-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530534-1-c000.parquet",
+   "row_group": 11,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00000-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409884-1-c000.parquet",
+   "row_group": 28,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00135-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309254-1-c000.parquet",
+   "row_group": 10,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00045-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521357-1-c000.parquet",
+   "row_group": 30,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00101-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473923-1-c000.parquet",
+   "row_group": 29,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00053-tid-5693493195600495993-8fff2f42-3988-4b3c-9daa-0917efbb2cd7-108524-1-c000.parquet",
+   "row_group": 28,
+   "rows": 64,
+   "eligible": 64
+  },
+  {
+   "file": "0/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00016-tid-4874455839739901370-f837cd26-dbb9-47a3-8bac-88c283bb67d7-69881-1-c000.parquet",
+   "row_group": 17,
+   "rows": 64,
+   "eligible": 64
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=7-9/part-00002-tid-7173838011874929574-0850be14-9de3-45eb-b72f-94362974809c-148111-1-c000.parquet",
+   "row_group": 22,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00056-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399882-1-c000.parquet",
+   "row_group": 46,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00054-tid-2399279149931122178-e0cc9e8a-4d25-45af-aee8-ecbc67875b00-612534-1-c000.parquet",
+   "row_group": 2,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00019-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219896-1-c000.parquet",
+   "row_group": 12,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00000-tid-6188836318885176850-9245414c-aa78-469c-91f4-ea552e0ac8f7-490588-1-c000.parquet",
+   "row_group": 16,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00023-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530455-1-c000.parquet",
+   "row_group": 30,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00163-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309236-1-c000.parquet",
+   "row_group": 39,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "4/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00016-tid-4811362396064699499-9af6dc1b-a5c7-4d79-908b-602553f8cf92-280121-1-c000.parquet",
+   "row_group": 2,
+   "rows": 122,
+   "eligible": 122
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00087-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473878-1-c000.parquet",
+   "row_group": 39,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=7-9/part-00001-tid-2183969348499537008-692a53eb-72d9-4bd4-833a-a6cc23b88413-492623-1-c000.parquet",
+   "row_group": 25,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00057-tid-8808207661906461888-5fe0d511-d570-45c8-9c36-b9f701e9c4d8-152845-1-c000.parquet",
+   "row_group": 2,
+   "rows": 59,
+   "eligible": 59
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00119-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300305-1-c000.parquet",
+   "row_group": 26,
+   "rows": 52,
+   "eligible": 52
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00053-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392502-1-c000.parquet",
+   "row_group": 9,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00031-tid-5693493195600495993-8fff2f42-3988-4b3c-9daa-0917efbb2cd7-108516-1-c000.parquet",
+   "row_group": 20,
+   "rows": 63,
+   "eligible": 63
+  },
+  {
+   "file": "5/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00023-tid-3713057426949460256-ef6dbe8b-c6ea-47be-8a5b-ee98bc008919-378036-1-c000.parquet",
+   "row_group": 23,
+   "rows": 119,
+   "eligible": 119
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00007-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008773-1-c000.parquet",
+   "row_group": 10,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00000-tid-7379811843206845736-8a35d7fd-6b4f-48a4-ab07-aeaf4ed846cc-111072-1-c000.parquet",
+   "row_group": 23,
+   "rows": 55,
+   "eligible": 55
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00160-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602444-1-c000.parquet",
+   "row_group": 10,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00084-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592965-1-c000.parquet",
+   "row_group": 17,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00047-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530467-1-c000.parquet",
+   "row_group": 32,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00027-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602335-1-c000.parquet",
+   "row_group": 33,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00052-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482452-1-c000.parquet",
+   "row_group": 28,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=7-9/part-00000-tid-6838288534679619546-4a9434fe-b8c9-4676-ab96-15000fc0bf81-239154-1-c000.parquet",
+   "row_group": 7,
+   "rows": 58,
+   "eligible": 57
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00252-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602548-1-c000.parquet",
+   "row_group": 22,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00047-tid-1076385374096148994-4fdb5d99-3318-4441-b097-ca1d3ad718e4-1014292-1-c000.parquet",
+   "row_group": 24,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00020-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309123-1-c000.parquet",
+   "row_group": 10,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=7-9/part-00007-tid-4052327471426483505-af8d434a-447f-47af-a7da-ba7df2dd5563-1819298-1-c000.parquet",
+   "row_group": 19,
+   "rows": 40,
+   "eligible": 38
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00032-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473828-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00017-tid-6788610333251177415-200b26fd-7ec7-4ac9-857a-cdfc7823dce5-56256-1-c000.parquet",
+   "row_group": 32,
+   "rows": 127,
+   "eligible": 127
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00000-tid-2399279149931122178-e0cc9e8a-4d25-45af-aee8-ecbc67875b00-612523-1-c000.parquet",
+   "row_group": 28,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "1/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00043-tid-2868833808659829586-baea9d6f-5f57-40a4-854d-42216730aaf7-96591-1-c000.parquet",
+   "row_group": 18,
+   "rows": 136,
+   "eligible": 136
+  },
+  {
+   "file": "8/least_dim_range=768-1024/aspect_ratio_bucket=13-18/part-00000-tid-3289047385949252828-47816bfe-7650-4626-94f9-a8462febf342-645986-1-c000.parquet",
+   "row_group": 24,
+   "rows": 414,
+   "eligible": 414
+  },
+  {
+   "file": "1/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00029-tid-2868833808659829586-baea9d6f-5f57-40a4-854d-42216730aaf7-96585-1-c000.parquet",
+   "row_group": 16,
+   "rows": 148,
+   "eligible": 148
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00067-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392519-1-c000.parquet",
+   "row_group": 16,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00017-tid-7304387261235231339-05b6095d-cdbf-4112-8b5a-8aab0d33b6a4-170967-1-c000.parquet",
+   "row_group": 6,
+   "rows": 63,
+   "eligible": 63
+  },
+  {
+   "file": "6/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00009-tid-7339039968305699768-b9447842-fa9a-4905-a36b-852106d65cc7-458199-1-c000.parquet",
+   "row_group": 17,
+   "rows": 105,
+   "eligible": 105
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00047-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409915-1-c000.parquet",
+   "row_group": 10,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00074-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219948-1-c000.parquet",
+   "row_group": 33,
+   "rows": 53,
+   "eligible": 53
+  },
+  {
+   "file": "0/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00018-tid-1244577582152672769-a893fb2b-a04a-4bae-9e1f-0ea2abea3f4b-68762-1-c000.parquet",
+   "row_group": 27,
+   "rows": 61,
+   "eligible": 61
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00067-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602383-1-c000.parquet",
+   "row_group": 9,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00028-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473826-1-c000.parquet",
+   "row_group": 8,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00075-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392563-1-c000.parquet",
+   "row_group": 11,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00279-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008644-1-c000.parquet",
+   "row_group": 14,
+   "rows": 35,
+   "eligible": 35
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00053-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008613-1-c000.parquet",
+   "row_group": 9,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00016-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521318-1-c000.parquet",
+   "row_group": 32,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "5/least_dim_range=768-1024/aspect_ratio_bucket=19-13/part-00000-tid-6247862233045596269-4b7654bf-0d1f-4346-82f8-5af1269f16b8-453238-1-c000.parquet",
+   "row_group": 20,
+   "rows": 431,
+   "eligible": 431
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00001-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225176-1-c000.parquet",
+   "row_group": 41,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00089-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392541-1-c000.parquet",
+   "row_group": 4,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "1/least_dim_range=1024-2048/aspect_ratio_bucket=7-9/part-00001-tid-8319164053558000529-af8670e3-0b52-47a9-9332-665b43fe4a69-104503-1-c000.parquet",
+   "row_group": 1,
+   "rows": 161,
+   "eligible": 159
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00044-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409914-1-c000.parquet",
+   "row_group": 19,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00047-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392535-1-c000.parquet",
+   "row_group": 4,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00083-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399806-1-c000.parquet",
+   "row_group": 51,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00005-tid-5693493195600495993-8fff2f42-3988-4b3c-9daa-0917efbb2cd7-108496-1-c000.parquet",
+   "row_group": 9,
+   "rows": 60,
+   "eligible": 60
+  },
+  {
+   "file": "5/least_dim_range=768-1024/aspect_ratio_bucket=13-18/part-00000-tid-489350507029065689-d6a7741c-140f-46a9-bcbd-e57c1a453a2a-447721-1-c000.parquet",
+   "row_group": 13,
+   "rows": 399,
+   "eligible": 399
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00221-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482670-1-c000.parquet",
+   "row_group": 8,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00011-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219866-1-c000.parquet",
+   "row_group": 36,
+   "rows": 54,
+   "eligible": 54
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00014-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521321-1-c000.parquet",
+   "row_group": 31,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "6/least_dim_range=1024-2048/aspect_ratio_bucket=19-13/part-00004-tid-1202015837904150870-1f2ea18f-4c7c-44f5-beee-0c594e6437e1-465182-1-c000.parquet",
+   "row_group": 4,
+   "rows": 134,
+   "eligible": 133
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00006-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521308-1-c000.parquet",
+   "row_group": 8,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00162-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309272-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00019-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592886-1-c000.parquet",
+   "row_group": 11,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00183-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008805-1-c000.parquet",
+   "row_group": 1,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00055-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399900-1-c000.parquet",
+   "row_group": 10,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00024-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663232-1-c000.parquet",
+   "row_group": 26,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00142-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530383-1-c000.parquet",
+   "row_group": 6,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00077-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530498-1-c000.parquet",
+   "row_group": 26,
+   "rows": 31,
+   "eligible": 31
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00094-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219956-1-c000.parquet",
+   "row_group": 23,
+   "rows": 56,
+   "eligible": 56
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00041-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530544-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00016-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530449-1-c000.parquet",
+   "row_group": 17,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "3/least_dim_range=4096+/aspect_ratio_bucket=18-13/part-00000-tid-2136949577010993224-4de71745-e6f1-4f9b-a4c0-eb32ba51cef2-252128-1-c000.parquet",
+   "row_group": 0,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00004-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399807-1-c000.parquet",
+   "row_group": 40,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00209-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008732-1-c000.parquet",
+   "row_group": 29,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00016-tid-5693493195600495993-8fff2f42-3988-4b3c-9daa-0917efbb2cd7-108479-1-c000.parquet",
+   "row_group": 13,
+   "rows": 62,
+   "eligible": 62
+  },
+  {
+   "file": "3/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00007-tid-2264536676348851028-b05879ee-19f2-4965-bcbf-0a44d2fba7fe-199715-1-c000.parquet",
+   "row_group": 18,
+   "rows": 104,
+   "eligible": 104
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00149-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309249-1-c000.parquet",
+   "row_group": 2,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00015-tid-4546344655943713580-24c3a118-5acc-4a9b-9957-c33111e51171-163631-1-c000.parquet",
+   "row_group": 15,
+   "rows": 53,
+   "eligible": 53
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00016-tid-3073265956477168376-95078635-3e78-43ee-a6b4-75fe1eb8b0a0-143558-1-c000.parquet",
+   "row_group": 27,
+   "rows": 123,
+   "eligible": 123
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00032-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663241-1-c000.parquet",
+   "row_group": 4,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "7/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00014-tid-3489751262890388824-d475a8d7-ecdb-4e2b-b973-15e26c7b6e47-509814-1-c000.parquet",
+   "row_group": 14,
+   "rows": 107,
+   "eligible": 107
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00096-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663174-1-c000.parquet",
+   "row_group": 8,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "9/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00011-tid-8249081172279073943-9754e9cb-4198-4a91-8778-798dc37d630d-650544-1-c000.parquet",
+   "row_group": 8,
+   "rows": 134,
+   "eligible": 134
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00006-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309093-1-c000.parquet",
+   "row_group": 18,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00090-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663167-1-c000.parquet",
+   "row_group": 4,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00034-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530483-1-c000.parquet",
+   "row_group": 36,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00041-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473861-1-c000.parquet",
+   "row_group": 6,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00014-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225182-1-c000.parquet",
+   "row_group": 14,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00002-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392465-1-c000.parquet",
+   "row_group": 31,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00064-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225205-1-c000.parquet",
+   "row_group": 46,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00013-tid-4117594853534417267-652b576d-9155-4c3a-aae9-adb9b1d36d98-329486-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00018-tid-6212024719316960360-1d58382a-d1db-4b5e-9d76-368d13f9633f-542554-1-c000.parquet",
+   "row_group": 16,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00115-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663183-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00051-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008619-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00050-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300236-1-c000.parquet",
+   "row_group": 10,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00109-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300283-1-c000.parquet",
+   "row_group": 1,
+   "rows": 52,
+   "eligible": 52
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00150-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309199-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00041-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392488-1-c000.parquet",
+   "row_group": 9,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "5/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00021-tid-4470049379494607969-d0f679b6-9468-47c0-9404-d69daf22355a-379345-1-c000.parquet",
+   "row_group": 8,
+   "rows": 129,
+   "eligible": 129
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00035-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225203-1-c000.parquet",
+   "row_group": 14,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "5/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00030-tid-4470049379494607969-d0f679b6-9468-47c0-9404-d69daf22355a-379351-1-c000.parquet",
+   "row_group": 16,
+   "rows": 143,
+   "eligible": 143
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00051-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521324-1-c000.parquet",
+   "row_group": 23,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00150-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530426-1-c000.parquet",
+   "row_group": 34,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00026-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225198-1-c000.parquet",
+   "row_group": 25,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00029-tid-2399279149931122178-e0cc9e8a-4d25-45af-aee8-ecbc67875b00-612554-1-c000.parquet",
+   "row_group": 14,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00029-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399863-1-c000.parquet",
+   "row_group": 52,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00095-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219960-1-c000.parquet",
+   "row_group": 20,
+   "rows": 55,
+   "eligible": 55
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00071-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473891-1-c000.parquet",
+   "row_group": 31,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00029-tid-6788610333251177415-200b26fd-7ec7-4ac9-857a-cdfc7823dce5-56275-1-c000.parquet",
+   "row_group": 10,
+   "rows": 122,
+   "eligible": 122
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00242-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482605-1-c000.parquet",
+   "row_group": 16,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00081-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225228-1-c000.parquet",
+   "row_group": 30,
+   "rows": 47,
+   "eligible": 47
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=19-13/part-00003-tid-4942729750437522708-156b3619-08fe-454a-9bf5-6c7a729779ef-145040-1-c000.parquet",
+   "row_group": 27,
+   "rows": 114,
+   "eligible": 114
+  },
+  {
+   "file": "0/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00024-tid-4874455839739901370-f837cd26-dbb9-47a3-8bac-88c283bb67d7-69884-1-c000.parquet",
+   "row_group": 6,
+   "rows": 66,
+   "eligible": 66
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00028-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225192-1-c000.parquet",
+   "row_group": 2,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00050-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225230-1-c000.parquet",
+   "row_group": 46,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00229-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602516-1-c000.parquet",
+   "row_group": 24,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "9/least_dim_range=4096+/aspect_ratio_bucket=18-13/part-00000-tid-7128807453061169116-47b9e21e-fddb-45ac-b665-6095ac9a60cb-4557044-1-c000.parquet",
+   "row_group": 6,
+   "rows": 10,
+   "eligible": 10
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00021-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592889-1-c000.parquet",
+   "row_group": 33,
+   "rows": 47,
+   "eligible": 47
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00008-tid-3073265956477168376-95078635-3e78-43ee-a6b4-75fe1eb8b0a0-143548-1-c000.parquet",
+   "row_group": 29,
+   "rows": 113,
+   "eligible": 113
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00040-tid-1076385374096148994-4fdb5d99-3318-4441-b097-ca1d3ad718e4-1014290-1-c000.parquet",
+   "row_group": 22,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00072-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225219-1-c000.parquet",
+   "row_group": 27,
+   "rows": 47,
+   "eligible": 47
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00019-tid-2399279149931122178-e0cc9e8a-4d25-45af-aee8-ecbc67875b00-612549-1-c000.parquet",
+   "row_group": 12,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00013-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399819-1-c000.parquet",
+   "row_group": 26,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00046-tid-5693493195600495993-8fff2f42-3988-4b3c-9daa-0917efbb2cd7-108509-1-c000.parquet",
+   "row_group": 12,
+   "rows": 63,
+   "eligible": 63
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00179-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482434-1-c000.parquet",
+   "row_group": 141,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00049-tid-6788610333251177415-200b26fd-7ec7-4ac9-857a-cdfc7823dce5-56278-1-c000.parquet",
+   "row_group": 5,
+   "rows": 134,
+   "eligible": 134
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00004-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473813-1-c000.parquet",
+   "row_group": 8,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "0/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00021-tid-1244577582152672769-a893fb2b-a04a-4bae-9e1f-0ea2abea3f4b-68763-1-c000.parquet",
+   "row_group": 24,
+   "rows": 70,
+   "eligible": 70
+  },
+  {
+   "file": "6/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00017-tid-7339039968305699768-b9447842-fa9a-4905-a36b-852106d65cc7-458198-1-c000.parquet",
+   "row_group": 30,
+   "rows": 111,
+   "eligible": 111
+  },
+  {
+   "file": "9/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00014-tid-6387935298441172161-ad749360-c344-472c-ae11-87fedc7766a2-649558-1-c000.parquet",
+   "row_group": 18,
+   "rows": 109,
+   "eligible": 109
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00031-tid-6188836318885176850-9245414c-aa78-469c-91f4-ea552e0ac8f7-490614-1-c000.parquet",
+   "row_group": 34,
+   "rows": 37,
+   "eligible": 37
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00218-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008836-1-c000.parquet",
+   "row_group": 15,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "3/least_dim_range=1024-2048/aspect_ratio_bucket=9-7/part-00001-tid-8976334874593319824-098f226c-2724-4b24-bbdd-c2a925b4f4c0-214660-1-c000.parquet",
+   "row_group": 21,
+   "rows": 131,
+   "eligible": 131
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00086-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592968-1-c000.parquet",
+   "row_group": 39,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00004-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309100-1-c000.parquet",
+   "row_group": 23,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00015-tid-7379811843206845736-8a35d7fd-6b4f-48a4-ab07-aeaf4ed846cc-111091-1-c000.parquet",
+   "row_group": 25,
+   "rows": 53,
+   "eligible": 53
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00061-tid-8521744926837061291-fe7b361e-ae9c-461d-ab4b-9b2c08a341fb-392512-1-c000.parquet",
+   "row_group": 39,
+   "rows": 24,
+   "eligible": 24
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00087-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521422-1-c000.parquet",
+   "row_group": 11,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00076-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300298-1-c000.parquet",
+   "row_group": 5,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00023-tid-8808207661906461888-5fe0d511-d570-45c8-9c36-b9f701e9c4d8-152796-1-c000.parquet",
+   "row_group": 20,
+   "rows": 57,
+   "eligible": 57
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00091-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008792-1-c000.parquet",
+   "row_group": 11,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00005-tid-4744704833575580603-ef566dad-25f0-4e7a-9415-752a32ab73df-57213-1-c000.parquet",
+   "row_group": 2,
+   "rows": 129,
+   "eligible": 129
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00038-tid-7379811843206845736-8a35d7fd-6b4f-48a4-ab07-aeaf4ed846cc-111092-1-c000.parquet",
+   "row_group": 15,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00023-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592892-1-c000.parquet",
+   "row_group": 10,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "9/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00012-tid-8249081172279073943-9754e9cb-4198-4a91-8778-798dc37d630d-650545-1-c000.parquet",
+   "row_group": 23,
+   "rows": 127,
+   "eligible": 127
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=19-13/part-00001-tid-4942729750437522708-156b3619-08fe-454a-9bf5-6c7a729779ef-145036-1-c000.parquet",
+   "row_group": 24,
+   "rows": 119,
+   "eligible": 119
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00014-tid-8808207661906461888-5fe0d511-d570-45c8-9c36-b9f701e9c4d8-152792-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00040-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521464-1-c000.parquet",
+   "row_group": 15,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00135-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530391-1-c000.parquet",
+   "row_group": 6,
+   "rows": 35,
+   "eligible": 35
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00048-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602372-1-c000.parquet",
+   "row_group": 7,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00027-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409903-1-c000.parquet",
+   "row_group": 14,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00106-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008618-1-c000.parquet",
+   "row_group": 10,
+   "rows": 31,
+   "eligible": 31
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00060-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592931-1-c000.parquet",
+   "row_group": 23,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00025-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225188-1-c000.parquet",
+   "row_group": 43,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "3/least_dim_range=1024-2048/aspect_ratio_bucket=19-13/part-00000-tid-3451216832261877256-b5993e7b-227c-4e37-844c-5a726285da2a-206660-1-c000.parquet",
+   "row_group": 24,
+   "rows": 98,
+   "eligible": 97
+  },
+  {
+   "file": "7/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00019-tid-3435423059858473309-421c7452-1cdf-426f-88b4-f8ede2fbedae-510981-1-c000.parquet",
+   "row_group": 15,
+   "rows": 133,
+   "eligible": 133
+  },
+  {
+   "file": "5/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00000-tid-4470049379494607969-d0f679b6-9468-47c0-9404-d69daf22355a-379331-1-c000.parquet",
+   "row_group": 30,
+   "rows": 120,
+   "eligible": 120
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00167-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530463-1-c000.parquet",
+   "row_group": 5,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00017-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602358-1-c000.parquet",
+   "row_group": 37,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00008-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602328-1-c000.parquet",
+   "row_group": 21,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00002-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225178-1-c000.parquet",
+   "row_group": 17,
+   "rows": 47,
+   "eligible": 47
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00045-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473865-1-c000.parquet",
+   "row_group": 21,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00004-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663138-1-c000.parquet",
+   "row_group": 33,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00082-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225257-1-c000.parquet",
+   "row_group": 48,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "4/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00028-tid-6254131672026345071-995ffa55-b1e4-435c-893c-73406c030674-281555-1-c000.parquet",
+   "row_group": 9,
+   "rows": 137,
+   "eligible": 137
+  },
+  {
+   "file": "1/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00014-tid-8615176656273858732-0c441b4d-b679-4387-957e-c8c4e4ae36a5-97759-1-c000.parquet",
+   "row_group": 24,
+   "rows": 120,
+   "eligible": 120
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00095-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521409-1-c000.parquet",
+   "row_group": 7,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00062-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482417-1-c000.parquet",
+   "row_group": 46,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00042-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592915-1-c000.parquet",
+   "row_group": 15,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00115-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530601-1-c000.parquet",
+   "row_group": 13,
+   "rows": 35,
+   "eligible": 35
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00000-tid-4546344655943713580-24c3a118-5acc-4a9b-9957-c33111e51171-163637-1-c000.parquet",
+   "row_group": 18,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00032-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592898-1-c000.parquet",
+   "row_group": 4,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00003-tid-3985966446593747716-e1a1e435-3a73-45bd-aaa5-5a52a0e8c8c9-622703-1-c000.parquet",
+   "row_group": 12,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00218-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602546-1-c000.parquet",
+   "row_group": 18,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00030-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300211-1-c000.parquet",
+   "row_group": 17,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00121-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482561-1-c000.parquet",
+   "row_group": 8,
+   "rows": 37,
+   "eligible": 37
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00078-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309184-1-c000.parquet",
+   "row_group": 17,
+   "rows": 47,
+   "eligible": 47
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00007-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225193-1-c000.parquet",
+   "row_group": 37,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00041-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602359-1-c000.parquet",
+   "row_group": 23,
+   "rows": 31,
+   "eligible": 31
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00061-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225213-1-c000.parquet",
+   "row_group": 23,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "6/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00008-tid-7339039968305699768-b9447842-fa9a-4905-a36b-852106d65cc7-458192-1-c000.parquet",
+   "row_group": 25,
+   "rows": 109,
+   "eligible": 109
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00034-tid-2399279149931122178-e0cc9e8a-4d25-45af-aee8-ecbc67875b00-612559-1-c000.parquet",
+   "row_group": 18,
+   "rows": 37,
+   "eligible": 36
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00044-tid-5786824476330851198-2dd1b07f-2470-465a-8782-f112a3f2d6f9-142237-1-c000.parquet",
+   "row_group": 6,
+   "rows": 138,
+   "eligible": 138
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00020-tid-1072245718921155732-4c756f38-c6f6-4164-bfec-683359cfab56-320484-1-c000.parquet",
+   "row_group": 3,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=18-13/part-00002-tid-5174967920177655896-293b8ef2-db5b-4daf-92ab-30fd06f74b01-609959-1-c000.parquet",
+   "row_group": 4,
+   "rows": 52,
+   "eligible": 52
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00016-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482416-1-c000.parquet",
+   "row_group": 9,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00034-tid-2916503634064288989-502eb69d-b028-4af3-8428-abe7bc2b267d-234611-1-c000.parquet",
+   "row_group": 9,
+   "rows": 53,
+   "eligible": 53
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00081-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473870-1-c000.parquet",
+   "row_group": 26,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00055-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530431-1-c000.parquet",
+   "row_group": 8,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00012-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008664-1-c000.parquet",
+   "row_group": 3,
+   "rows": 30,
+   "eligible": 30
+  },
+  {
+   "file": "7/least_dim_range=1024-2048/aspect_ratio_bucket=18-13/part-00000-tid-6094969956558181041-f1073a04-b1ee-436b-be53-0091ce722bdf-512616-1-c000.parquet",
+   "row_group": 21,
+   "rows": 80,
+   "eligible": 80
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00059-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530419-1-c000.parquet",
+   "row_group": 18,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00059-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219864-1-c000.parquet",
+   "row_group": 24,
+   "rows": 54,
+   "eligible": 54
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00098-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008695-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00069-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521329-1-c000.parquet",
+   "row_group": 9,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=18-13/part-00001-tid-5174967920177655896-293b8ef2-db5b-4daf-92ab-30fd06f74b01-609957-1-c000.parquet",
+   "row_group": 18,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00035-tid-8808207661906461888-5fe0d511-d570-45c8-9c36-b9f701e9c4d8-152788-1-c000.parquet",
+   "row_group": 13,
+   "rows": 55,
+   "eligible": 55
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00184-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482502-1-c000.parquet",
+   "row_group": 18,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00125-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008727-1-c000.parquet",
+   "row_group": 12,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00097-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399912-1-c000.parquet",
+   "row_group": 51,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=18-13/part-00000-tid-5174967920177655896-293b8ef2-db5b-4daf-92ab-30fd06f74b01-609958-1-c000.parquet",
+   "row_group": 29,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "0/least_dim_range=768-1024/aspect_ratio_bucket=13-18/part-00003-tid-5217958566548027900-92ed30e1-027a-4fd5-ab28-b8709a2a4815-88142-1-c000.parquet",
+   "row_group": 16,
+   "rows": 411,
+   "eligible": 411
+  },
+  {
+   "file": "6/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00014-tid-7339039968305699768-b9447842-fa9a-4905-a36b-852106d65cc7-458201-1-c000.parquet",
+   "row_group": 33,
+   "rows": 110,
+   "eligible": 110
+  },
+  {
+   "file": "7/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00013-tid-3435423059858473309-421c7452-1cdf-426f-88b4-f8ede2fbedae-510972-1-c000.parquet",
+   "row_group": 19,
+   "rows": 132,
+   "eligible": 132
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=19-13/part-00008-tid-4942729750437522708-156b3619-08fe-454a-9bf5-6c7a729779ef-145039-1-c000.parquet",
+   "row_group": 2,
+   "rows": 134,
+   "eligible": 134
+  },
+  {
+   "file": "1/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00015-tid-8615176656273858732-0c441b4d-b679-4387-957e-c8c4e4ae36a5-97767-1-c000.parquet",
+   "row_group": 28,
+   "rows": 114,
+   "eligible": 114
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00014-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309126-1-c000.parquet",
+   "row_group": 3,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=7-9/part-00001-tid-5210155868349205215-b159b2a3-536b-42c1-99c7-afd7bbe5d42e-120447-1-c000.parquet",
+   "row_group": 13,
+   "rows": 63,
+   "eligible": 63
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00053-tid-1076385374096148994-4fdb5d99-3318-4441-b097-ca1d3ad718e4-1014283-1-c000.parquet",
+   "row_group": 3,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00043-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482442-1-c000.parquet",
+   "row_group": 52,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00062-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008669-1-c000.parquet",
+   "row_group": 3,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00014-tid-1216395964677637099-bd9728fb-1c1b-4820-98ba-25b6c41a34b7-240183-1-c000.parquet",
+   "row_group": 14,
+   "rows": 57,
+   "eligible": 57
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00090-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225288-1-c000.parquet",
+   "row_group": 7,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00150-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008851-1-c000.parquet",
+   "row_group": 7,
+   "rows": 30,
+   "eligible": 30
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00187-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008723-1-c000.parquet",
+   "row_group": 14,
+   "rows": 29,
+   "eligible": 29
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00099-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530583-1-c000.parquet",
+   "row_group": 28,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "6/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00033-tid-7339039968305699768-b9447842-fa9a-4905-a36b-852106d65cc7-458202-1-c000.parquet",
+   "row_group": 34,
+   "rows": 103,
+   "eligible": 103
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00034-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409923-1-c000.parquet",
+   "row_group": 28,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00075-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592950-1-c000.parquet",
+   "row_group": 37,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00143-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309235-1-c000.parquet",
+   "row_group": 1,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00128-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008759-1-c000.parquet",
+   "row_group": 22,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00113-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399867-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=9-7/part-00004-tid-4174217548759426356-1f80cef5-fdbc-438a-b1a1-9ab1fe2df5d1-148715-1-c000.parquet",
+   "row_group": 16,
+   "rows": 130,
+   "eligible": 130
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00062-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592929-1-c000.parquet",
+   "row_group": 39,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00000-tid-3985966446593747716-e1a1e435-3a73-45bd-aaa5-5a52a0e8c8c9-622706-1-c000.parquet",
+   "row_group": 10,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00010-tid-2399279149931122178-e0cc9e8a-4d25-45af-aee8-ecbc67875b00-612529-1-c000.parquet",
+   "row_group": 13,
+   "rows": 30,
+   "eligible": 30
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00065-tid-5903259773930514604-902acc50-d2ab-4304-9dc9-979e5d09c0b7-156199-1-c000.parquet",
+   "row_group": 17,
+   "rows": 58,
+   "eligible": 58
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00019-tid-4117594853534417267-652b576d-9155-4c3a-aae9-adb9b1d36d98-329492-1-c000.parquet",
+   "row_group": 26,
+   "rows": 60,
+   "eligible": 60
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00018-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008598-1-c000.parquet",
+   "row_group": 17,
+   "rows": 30,
+   "eligible": 30
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00043-tid-5786824476330851198-2dd1b07f-2470-465a-8782-f112a3f2d6f9-142249-1-c000.parquet",
+   "row_group": 22,
+   "rows": 138,
+   "eligible": 138
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00011-tid-7304387261235231339-05b6095d-cdbf-4112-8b5a-8aab0d33b6a4-170962-1-c000.parquet",
+   "row_group": 18,
+   "rows": 64,
+   "eligible": 64
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00049-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219876-1-c000.parquet",
+   "row_group": 33,
+   "rows": 56,
+   "eligible": 56
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00008-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225195-1-c000.parquet",
+   "row_group": 37,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00045-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530505-1-c000.parquet",
+   "row_group": 12,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00056-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473850-1-c000.parquet",
+   "row_group": 41,
+   "rows": 15,
+   "eligible": 15
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00076-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521345-1-c000.parquet",
+   "row_group": 29,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00029-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219925-1-c000.parquet",
+   "row_group": 14,
+   "rows": 51,
+   "eligible": 51
+  },
+  {
+   "file": "0/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00004-tid-4874455839739901370-f837cd26-dbb9-47a3-8bac-88c283bb67d7-69871-1-c000.parquet",
+   "row_group": 25,
+   "rows": 62,
+   "eligible": 62
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00113-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663211-1-c000.parquet",
+   "row_group": 15,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00039-tid-2399279149931122178-e0cc9e8a-4d25-45af-aee8-ecbc67875b00-612565-1-c000.parquet",
+   "row_group": 27,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00069-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300287-1-c000.parquet",
+   "row_group": 9,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00107-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309190-1-c000.parquet",
+   "row_group": 19,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00041-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663117-1-c000.parquet",
+   "row_group": 27,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00178-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309268-1-c000.parquet",
+   "row_group": 20,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00032-tid-2916503634064288989-502eb69d-b028-4af3-8428-abe7bc2b267d-234624-1-c000.parquet",
+   "row_group": 21,
+   "rows": 53,
+   "eligible": 53
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00022-tid-1075084272980383453-14163282-6c22-4e56-892c-7fd23c8b9939-493824-1-c000.parquet",
+   "row_group": 22,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00004-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602330-1-c000.parquet",
+   "row_group": 33,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00046-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521338-1-c000.parquet",
+   "row_group": 35,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00057-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602368-1-c000.parquet",
+   "row_group": 15,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00003-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399824-1-c000.parquet",
+   "row_group": 43,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00176-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482514-1-c000.parquet",
+   "row_group": 2,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00116-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530576-1-c000.parquet",
+   "row_group": 18,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00024-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521451-1-c000.parquet",
+   "row_group": 32,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00118-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530606-1-c000.parquet",
+   "row_group": 42,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00012-tid-4117594853534417267-652b576d-9155-4c3a-aae9-adb9b1d36d98-329487-1-c000.parquet",
+   "row_group": 29,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00028-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399860-1-c000.parquet",
+   "row_group": 35,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=7-9/part-00005-tid-2183969348499537008-692a53eb-72d9-4bd4-833a-a6cc23b88413-492624-1-c000.parquet",
+   "row_group": 8,
+   "rows": 56,
+   "eligible": 53
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00204-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008691-1-c000.parquet",
+   "row_group": 17,
+   "rows": 35,
+   "eligible": 35
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00003-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473811-1-c000.parquet",
+   "row_group": 40,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00174-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482543-1-c000.parquet",
+   "row_group": 1,
+   "rows": 35,
+   "eligible": 35
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00241-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602537-1-c000.parquet",
+   "row_group": 20,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00024-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473822-1-c000.parquet",
+   "row_group": 20,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00004-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482392-1-c000.parquet",
+   "row_group": 36,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00011-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592882-1-c000.parquet",
+   "row_group": 28,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00018-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602646-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00039-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409918-1-c000.parquet",
+   "row_group": 1,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00121-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663217-1-c000.parquet",
+   "row_group": 3,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00059-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300265-1-c000.parquet",
+   "row_group": 7,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00224-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482659-1-c000.parquet",
+   "row_group": 7,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "9/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00005-tid-8249081172279073943-9754e9cb-4198-4a91-8778-798dc37d630d-650533-1-c000.parquet",
+   "row_group": 22,
+   "rows": 121,
+   "eligible": 121
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00026-tid-3040915578319674916-a268b74f-42bc-49c9-81d2-70ff18634e97-551589-1-c000.parquet",
+   "row_group": 20,
+   "rows": 54,
+   "eligible": 54
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00032-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399876-1-c000.parquet",
+   "row_group": 30,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00079-tid-2211676797802791473-cbf425bb-7583-468f-886b-49946f031e9f-225265-1-c000.parquet",
+   "row_group": 36,
+   "rows": 54,
+   "eligible": 54
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00009-tid-1076385374096148994-4fdb5d99-3318-4441-b097-ca1d3ad718e4-1014328-1-c000.parquet",
+   "row_group": 20,
+   "rows": 30,
+   "eligible": 30
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00057-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482488-1-c000.parquet",
+   "row_group": 13,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00000-tid-2916503634064288989-502eb69d-b028-4af3-8428-abe7bc2b267d-234592-1-c000.parquet",
+   "row_group": 8,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00183-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530512-1-c000.parquet",
+   "row_group": 17,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "4/least_dim_range=768-1024/aspect_ratio_bucket=13-18/part-00002-tid-8983635448540641323-74e54ec5-81d2-44d1-b74e-7a32ff13fe4c-364585-1-c000.parquet",
+   "row_group": 5,
+   "rows": 484,
+   "eligible": 484
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00029-tid-5786824476330851198-2dd1b07f-2470-465a-8782-f112a3f2d6f9-142227-1-c000.parquet",
+   "row_group": 6,
+   "rows": 145,
+   "eligible": 145
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00040-tid-7379811843206845736-8a35d7fd-6b4f-48a4-ab07-aeaf4ed846cc-111068-1-c000.parquet",
+   "row_group": 29,
+   "rows": 52,
+   "eligible": 52
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00057-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309152-1-c000.parquet",
+   "row_group": 12,
+   "rows": 44,
+   "eligible": 44
+  },
+  {
+   "file": "9/least_dim_range=1024-2048/aspect_ratio_bucket=19-13/part-00004-tid-5606962667494863421-d51276d9-2ff9-45a4-a8a0-a128d47b1b8e-655323-1-c000.parquet",
+   "row_group": 22,
+   "rows": 141,
+   "eligible": 141
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00092-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530574-1-c000.parquet",
+   "row_group": 16,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00171-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602484-1-c000.parquet",
+   "row_group": 29,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00029-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409910-1-c000.parquet",
+   "row_group": 6,
+   "rows": 39,
+   "eligible": 39
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00096-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530490-1-c000.parquet",
+   "row_group": 6,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00124-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530393-1-c000.parquet",
+   "row_group": 27,
+   "rows": 37,
+   "eligible": 37
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00039-tid-1076385374096148994-4fdb5d99-3318-4441-b097-ca1d3ad718e4-1014278-1-c000.parquet",
+   "row_group": 31,
+   "rows": 31,
+   "eligible": 31
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00036-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309115-1-c000.parquet",
+   "row_group": 32,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00010-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602324-1-c000.parquet",
+   "row_group": 6,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00057-tid-5903259773930514604-902acc50-d2ab-4304-9dc9-979e5d09c0b7-156180-1-c000.parquet",
+   "row_group": 19,
+   "rows": 52,
+   "eligible": 52
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00020-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008602-1-c000.parquet",
+   "row_group": 18,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00064-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399932-1-c000.parquet",
+   "row_group": 41,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00185-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530481-1-c000.parquet",
+   "row_group": 8,
+   "rows": 37,
+   "eligible": 37
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=19-13/part-00007-tid-4942729750437522708-156b3619-08fe-454a-9bf5-6c7a729779ef-145043-1-c000.parquet",
+   "row_group": 13,
+   "rows": 128,
+   "eligible": 128
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00041-tid-6188836318885176850-9245414c-aa78-469c-91f4-ea552e0ac8f7-490637-1-c000.parquet",
+   "row_group": 2,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00038-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399894-1-c000.parquet",
+   "row_group": 1,
+   "rows": 43,
+   "eligible": 43
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00059-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592928-1-c000.parquet",
+   "row_group": 17,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00023-tid-3073265956477168376-95078635-3e78-43ee-a6b4-75fe1eb8b0a0-143561-1-c000.parquet",
+   "row_group": 3,
+   "rows": 124,
+   "eligible": 124
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00017-tid-4546344655943713580-24c3a118-5acc-4a9b-9957-c33111e51171-163652-1-c000.parquet",
+   "row_group": 27,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00038-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409924-1-c000.parquet",
+   "row_group": 9,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00001-tid-6188836318885176850-9245414c-aa78-469c-91f4-ea552e0ac8f7-490591-1-c000.parquet",
+   "row_group": 12,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00041-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309178-1-c000.parquet",
+   "row_group": 19,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00005-tid-1072245718921155732-4c756f38-c6f6-4164-bfec-683359cfab56-320476-1-c000.parquet",
+   "row_group": 11,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "4/least_dim_range=1024-2048/aspect_ratio_bucket=7-9/part-00002-tid-5759394034570817121-a4b450cd-151b-4932-8b61-5b2c5af879af-292263-1-c000.parquet",
+   "row_group": 13,
+   "rows": 118,
+   "eligible": 116
+  },
+  {
+   "file": "6/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00000-tid-7339039968305699768-b9447842-fa9a-4905-a36b-852106d65cc7-458187-1-c000.parquet",
+   "row_group": 1,
+   "rows": 95,
+   "eligible": 95
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00013-tid-320745816836869253-22dd6aa2-12a1-46b5-81c3-fea509742811-1199096-1-c000.parquet",
+   "row_group": 23,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00117-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309232-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00027-tid-7742428161269319704-a06e6ead-2521-4ca0-94cc-b39ffd7feac4-482409-1-c000.parquet",
+   "row_group": 25,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00092-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473915-1-c000.parquet",
+   "row_group": 19,
+   "rows": 46,
+   "eligible": 46
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00007-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592876-1-c000.parquet",
+   "row_group": 8,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00003-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409875-1-c000.parquet",
+   "row_group": 1,
+   "rows": 32,
+   "eligible": 32
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00160-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309241-1-c000.parquet",
+   "row_group": 31,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00048-tid-7379811843206845736-8a35d7fd-6b4f-48a4-ab07-aeaf4ed846cc-111074-1-c000.parquet",
+   "row_group": 8,
+   "rows": 60,
+   "eligible": 60
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00007-tid-3073265956477168376-95078635-3e78-43ee-a6b4-75fe1eb8b0a0-143551-1-c000.parquet",
+   "row_group": 7,
+   "rows": 110,
+   "eligible": 110
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00096-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309153-1-c000.parquet",
+   "row_group": 23,
+   "rows": 49,
+   "eligible": 49
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00021-tid-4744704833575580603-ef566dad-25f0-4e7a-9415-752a32ab73df-57232-1-c000.parquet",
+   "row_group": 25,
+   "rows": 146,
+   "eligible": 146
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=7-9/part-00003-tid-5376876660111508060-12784e85-f6c0-4abb-998b-3a15e747aff3-327874-1-c000.parquet",
+   "row_group": 17,
+   "rows": 60,
+   "eligible": 59
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00005-tid-2030172439437354478-d2319bc4-8e75-4398-879a-7ec8eb0db7ac-417290-1-c000.parquet",
+   "row_group": 10,
+   "rows": 47,
+   "eligible": 47
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00002-tid-5693493195600495993-8fff2f42-3988-4b3c-9daa-0917efbb2cd7-108483-1-c000.parquet",
+   "row_group": 12,
+   "rows": 57,
+   "eligible": 57
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00196-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008693-1-c000.parquet",
+   "row_group": 17,
+   "rows": 33,
+   "eligible": 33
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00120-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663201-1-c000.parquet",
+   "row_group": 14,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00055-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602365-1-c000.parquet",
+   "row_group": 26,
+   "rows": 36,
+   "eligible": 36
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00013-tid-5693493195600495993-8fff2f42-3988-4b3c-9daa-0917efbb2cd7-108472-1-c000.parquet",
+   "row_group": 1,
+   "rows": 61,
+   "eligible": 61
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00003-tid-1343945207633234369-db114c95-a146-40c3-8991-79f07a0432b8-1008751-1-c000.parquet",
+   "row_group": 19,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00072-tid-725183184287001633-7d44de60-81c1-464b-9875-1645d25774a0-219940-1-c000.parquet",
+   "row_group": 37,
+   "rows": 54,
+   "eligible": 54
+  },
+  {
+   "file": "8/least_dim_range=1024-2048/aspect_ratio_bucket=19-13/part-00005-tid-7732386699473824533-3082a413-18a7-4e2c-9de9-a97f1a99dbee-585479-1-c000.parquet",
+   "row_group": 21,
+   "rows": 140,
+   "eligible": 140
+  },
+  {
+   "file": "2/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00026-tid-5786824476330851198-2dd1b07f-2470-465a-8782-f112a3f2d6f9-142236-1-c000.parquet",
+   "row_group": 24,
+   "rows": 134,
+   "eligible": 134
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00073-tid-1449000712716804185-ffd649dc-af59-4d1b-9d0a-dd900d7a8d49-530482-1-c000.parquet",
+   "row_group": 9,
+   "rows": 37,
+   "eligible": 37
+  },
+  {
+   "file": "7/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00054-tid-5467051280147413034-9bd9e5bd-ea9b-44c8-b9ca-3f537f9ddad7-521455-1-c000.parquet",
+   "row_group": 15,
+   "rows": 42,
+   "eligible": 42
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00002-tid-4546344655943713580-24c3a118-5acc-4a9b-9957-c33111e51171-163633-1-c000.parquet",
+   "row_group": 13,
+   "rows": 50,
+   "eligible": 50
+  },
+  {
+   "file": "0/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00021-tid-4874455839739901370-f837cd26-dbb9-47a3-8bac-88c283bb67d7-69883-1-c000.parquet",
+   "row_group": 16,
+   "rows": 69,
+   "eligible": 69
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=9-7/part-00004-tid-5141368735902203671-3d3f664a-a6ac-4fd5-99b8-0d0e13c6d9b4-67410-1-c000.parquet",
+   "row_group": 24,
+   "rows": 139,
+   "eligible": 139
+  },
+  {
+   "file": "1/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00006-tid-7379811843206845736-8a35d7fd-6b4f-48a4-ab07-aeaf4ed846cc-111110-1-c000.parquet",
+   "row_group": 27,
+   "rows": 53,
+   "eligible": 53
+  },
+  {
+   "file": "0/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00009-tid-1244577582152672769-a893fb2b-a04a-4bae-9e1f-0ea2abea3f4b-68748-1-c000.parquet",
+   "row_group": 15,
+   "rows": 65,
+   "eligible": 65
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00031-tid-3692918358817722633-d30d1e4e-c373-4297-8e4c-27f14b2e0e13-409908-1-c000.parquet",
+   "row_group": 24,
+   "rows": 37,
+   "eligible": 37
+  },
+  {
+   "file": "1/least_dim_range=1024-2048/aspect_ratio_bucket=13-19/part-00016-tid-8615176656273858732-0c441b4d-b679-4387-957e-c8c4e4ae36a5-97771-1-c000.parquet",
+   "row_group": 24,
+   "rows": 121,
+   "eligible": 121
+  },
+  {
+   "file": "6/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00010-tid-8315410795155228977-3b41b701-5099-406c-b1b3-b290d5f2a45a-473823-1-c000.parquet",
+   "row_group": 28,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=9-7/part-00014-tid-3985966446593747716-e1a1e435-3a73-45bd-aaa5-5a52a0e8c8c9-622725-1-c000.parquet",
+   "row_group": 18,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00010-tid-6788610333251177415-200b26fd-7ec7-4ac9-857a-cdfc7823dce5-56250-1-c000.parquet",
+   "row_group": 23,
+   "rows": 136,
+   "eligible": 136
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00001-tid-2399279149931122178-e0cc9e8a-4d25-45af-aee8-ecbc67875b00-612531-1-c000.parquet",
+   "row_group": 4,
+   "rows": 27,
+   "eligible": 27
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00050-tid-6026890039873589603-10e10831-7f90-4db8-ad82-17ac16673070-592916-1-c000.parquet",
+   "row_group": 26,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=19-13/part-00001-tid-4546344655943713580-24c3a118-5acc-4a9b-9957-c33111e51171-163639-1-c000.parquet",
+   "row_group": 0,
+   "rows": 100,
+   "eligible": 100
+  },
+  {
+   "file": "3/least_dim_range=2048-4096/aspect_ratio_bucket=18-13/part-00000-tid-6807904832723118918-6fbcb228-e876-4127-a242-9dc8422a49e2-232982-1-c000.parquet",
+   "row_group": 24,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00004-tid-9034345393534605688-aac10c36-5ee2-47d1-893b-2a9c7b7222a8-300198-1-c000.parquet",
+   "row_group": 25,
+   "rows": 34,
+   "eligible": 34
+  },
+  {
+   "file": "2/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00051-tid-5903259773930514604-902acc50-d2ab-4304-9dc9-979e5d09c0b7-156144-1-c000.parquet",
+   "row_group": 32,
+   "rows": 48,
+   "eligible": 48
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00016-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399827-1-c000.parquet",
+   "row_group": 10,
+   "rows": 41,
+   "eligible": 41
+  },
+  {
+   "file": "9/least_dim_range=2048-4096/aspect_ratio_bucket=13-18/part-00050-tid-8970687882109323868-88ae35b6-039e-428e-bd80-5d1bcae533f2-663147-1-c000.parquet",
+   "row_group": 28,
+   "rows": 45,
+   "eligible": 45
+  },
+  {
+   "file": "5/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00069-tid-4799534837478538429-1f43f27b-7acf-4b46-9200-68fe57a2aae8-399951-1-c000.parquet",
+   "row_group": 52,
+   "rows": 40,
+   "eligible": 40
+  },
+  {
+   "file": "4/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00001-tid-4423737974493038814-96a77ad5-9630-44cc-bfe5-c6246ce67f38-309106-1-c000.parquet",
+   "row_group": 18,
+   "rows": 38,
+   "eligible": 38
+  },
+  {
+   "file": "0/least_dim_range=1024-2048/aspect_ratio_bucket=13-18/part-00016-tid-6788610333251177415-200b26fd-7ec7-4ac9-857a-cdfc7823dce5-56262-1-c000.parquet",
+   "row_group": 32,
+   "rows": 125,
+   "eligible": 125
+  },
+  {
+   "file": "8/least_dim_range=2048-4096/aspect_ratio_bucket=13-19/part-00250-tid-187361836317707818-37c6bdf3-4d75-4925-b1b7-6046dd389c80-602496-1-c000.parquet",
+   "row_group": 11,
+   "rows": 36,
+   "eligible": 36
+  }
+ ]
+}

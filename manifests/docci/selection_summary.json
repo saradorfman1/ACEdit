@@ -1,0 +1,62 @@
+{
+  "args": {
+    "docci_dir": ".cache/docci",
+    "output_dir": "manifests/docci",
+    "splits": "train",
+    "min_short_side": "768",
+    "classifier": "file",
+    "classification_file": "manifests/docci/labels.jsonl",
+    "claude_model": "claude-haiku-5-5",
+    "claude_chunk_size": "40",
+    "claude_workers": "4",
+    "targets": "None",
+    "reserve_frac": "0.1",
+    "max_per_cluster": "8",
+    "max_per_entity": "10",
+    "max_vehicle": "60",
+    "max_text_dominant": "60",
+    "max_caption_similarity": "0.45",
+    "seed": "0"
+  },
+  "candidates": 9222,
+  "candidates_per_bucket": {
+    "indoor": 2678,
+    "nature": 1415,
+    "animals": 1379,
+    "urban": 3374,
+    "food": 198,
+    "other": 178
+  },
+  "selected_main": 1000,
+  "selected_reserve": 82,
+  "main_per_bucket": {
+    "food": 86,
+    "animals": 210,
+    "nature": 230,
+    "indoor": 244,
+    "urban": 230
+  },
+  "main_clusters_used": 149,
+  "main_flags": {
+    "text_dominant": 60,
+    "vehicle_focus": 60,
+    "person_prominent": 4
+  },
+  "main_orientation": {
+    "landscape": 702,
+    "portrait": 298
+  },
+  "main_entity_tagged": {
+    "#E_CAT_TIGER": 10,
+    "#E_DOG_IVY": 9,
+    "#E_CAT_DD": 7,
+    "#E_CAT_YOSHI": 7,
+    "#E_CAT_ROSIE": 2,
+    "#E_DOG_MON": 1,
+    "#E_CAR_BBIMMER": 3,
+    "#E_TAG_BUSCAR": 1,
+    "#E_TAG_HICKIE": 1,
+    "#E_CAR_GVOLVO": 1
+  },
+  "main_caption_words_median": 113.5
+}

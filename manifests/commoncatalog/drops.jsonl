@@ -1,0 +1,194 @@
+{"example_id": "cc_5344216426", "reason": "orientation: overhead shot with no clear up"}
+{"example_id": "cc_5887730049", "reason": "orientation: fisheye shot with no clear up"}
+{"example_id": "cc_9218336211", "reason": "orientation: no clear up"}
+{"example_id": "cc_9984049563", "reason": "orientation: no clear up"}
+{"example_id": "cc_10029998034", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_10471705826", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_13742466405", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_13941101824", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_13982087055", "reason": "visual QC: watermark (flags qwen=[] agent=['watermark'])"}
+{"example_id": "cc_3628437201", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_4104214656", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=[])"}
+{"example_id": "cc_4309243958", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_4572681388", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_4620563865", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_469066598", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_5075688721", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_5209880663", "reason": "visual QC: watermark (flags qwen=[] agent=['watermark'])"}
+{"example_id": "cc_5403646463", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_5491533678", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_5530802640", "reason": "visual QC: watermark (flags qwen=[] agent=['watermark'])"}
+{"example_id": "cc_5543382920", "reason": "visual QC: watermark (flags qwen=['non_photo', 'watermark'] agent=['watermark'])"}
+{"example_id": "cc_5608506643", "reason": "visual QC: watermark (flags qwen=[] agent=['watermark'])"}
+{"example_id": "cc_58014860", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_5848039252", "reason": "visual QC: watermark (flags qwen=[] agent=['watermark'])"}
+{"example_id": "cc_5927496739", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_5964691490", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['collage', 'watermark'])"}
+{"example_id": "cc_6262134702", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_7094875701", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_7525139016", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_7558482072", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_8054920221", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_8308487397", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_8456384667", "reason": "visual QC: watermark (flags qwen=[] agent=['watermark'])"}
+{"example_id": "cc_8558080328", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_8637288793", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_9216866644", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_12066990453", "reason": "visual QC: border/collage/composite (flags qwen=['watermark'] agent=['collage'])"}
+{"example_id": "cc_3242562521", "reason": "visual QC: border/collage/composite (flags qwen=['collage'] agent=['collage'])"}
+{"example_id": "cc_4419879347", "reason": "visual QC: border/collage/composite (flags qwen=[] agent=['collage'])"}
+{"example_id": "cc_4477617579", "reason": "visual QC: border/collage/composite (flags qwen=['watermark'] agent=['collage'])"}
+{"example_id": "cc_4619036452", "reason": "visual QC: border/collage/composite (flags qwen=['collage'] agent=[])"}
+{"example_id": "cc_5204255477", "reason": "visual QC: border/collage/composite (flags qwen=[] agent=['collage'])"}
+{"example_id": "cc_808728068", "reason": "visual QC: border/collage/composite (flags qwen=[] agent=['collage'])"}
+{"example_id": "cc_10137313356", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['non_photo', 'watermark'] agent=[])"}
+{"example_id": "cc_11302818404", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_1902596692", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_2421774666", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_5917106867", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['collage', 'non_photo'] agent=[])"}
+{"example_id": "cc_7156322589", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_8701108126", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['collage'] agent=[])"}
+{"example_id": "cc_8908448056", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_3507393930", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_356179561", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_3703559622", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_4079724194", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_503362117", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_5270753191", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_5900574849", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_5916958342", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_6546740273", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_8708207900", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_9131007317", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_205153919", "reason": "visual QC: nsfw (nudity, gore, profanity) (flags qwen=['nsfw'] agent=[])"}
+{"example_id": "cc_2683827570", "reason": "visual QC: nsfw (nudity, gore, profanity) (flags qwen=['collage', 'nsfw'] agent=[])"}
+{"example_id": "cc_2992220382", "reason": "visual QC: nsfw (nudity, gore, profanity) (flags qwen=['nsfw'] agent=[])"}
+{"example_id": "cc_4530592482", "reason": "visual QC: nsfw (nudity, gore, profanity) (flags qwen=['nsfw'] agent=[])"}
+{"example_id": "cc_4803576805", "reason": "visual QC: nsfw (nudity, gore, profanity) (flags qwen=['nsfw'] agent=[])"}
+{"example_id": "cc_4886467576", "reason": "visual QC: nsfw (nudity, gore, profanity) (flags qwen=['nsfw'] agent=[])"}
+{"example_id": "cc_6159161561", "reason": "visual QC: nsfw (nudity, gore, profanity) (flags qwen=['nsfw'] agent=[])"}
+{"example_id": "cc_7603617612", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_8576242665", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_9203975437", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_9206336717", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_9310878738", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_6184110757", "reason": "visual QC: watermark (flags qwen=['watermark'] agent=['collage', 'watermark'])"}
+{"example_id": "cc_3476089416", "reason": "visual QC: border/collage/composite (flags qwen=['watermark'] agent=['watermark'])"}
+{"example_id": "cc_3322801307", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_8469314617", "reason": "visual QC: not an ordinary photo (document, drawing, abstract, photo of prints) (flags qwen=['non_photo'] agent=[])"}
+{"example_id": "cc_799177845", "reason": "visual QC: unusable (blurred, black or washed out) (flags qwen=['unusable'] agent=[])"}
+{"example_id": "cc_10031859815", "reason": "edit instructions: writer could not fit 10 valid edits (real photo is only a rippled water reflection of two tree shapes; no shared object left for a non-conflicting Remove and)"}
+{"example_id": "cc_10331076725", "reason": "edit instructions: writer could not fit 10 valid edits (bottom exhibit is barely visible in the real photo; every other shared object (3 chips, 3 labels, wall) is already edite)"}
+{"example_id": "cc_107536203", "reason": "edit instructions: writer could not fit 10 valid edits (too few large objects shared by both images: only the crowd, candles, trees, screen and lamps, so the Remove/Replace slo)"}
+{"example_id": "cc_11329181394", "reason": "edit instructions: writer could not fit 10 valid edits (Only the tree, sky and sun are shared; edits are forced to overlap on the tree's branches (removed branches whose color )"}
+{"example_id": "cc_1202026706", "reason": "edit instructions: writer could not fit 10 valid edits (The real photo shows only the cat's body and legs (no head, no clear tail); with the car and pavement there are too few )"}
+{"example_id": "cc_12092014076", "reason": "edit instructions: writer could not fit 10 valid edits (Too few shared objects: the real photo is a painted mural only (tiny painted dog, no real figures), while the synthetic )"}
+{"example_id": "cc_1250881104", "reason": "edit instructions: writer could not fit 10 valid edits (only a jet, its smoke trail and an empty sky are shared; the jet is tiny in the real photo, so the second Remove/Replace)"}
+{"example_id": "cc_13550826334", "reason": "edit instructions: writer could not fit 10 valid edits (The real and synthetic shrines share few distinct objects; the niche resized in slot 10 contains the small Buddha statue)"}
+{"example_id": "cc_13875465353", "reason": "edit instructions: writer could not fit 10 valid edits (Only one object (a crescent moon on black); the real moon is tiny and almost invisible, so there are no clean Remove/Rep)"}
+{"example_id": "cc_14012068024", "reason": "edit instructions: writer could not fit 10 valid edits (real shows only canopy and trunks; no background tree on the right and no free Replace target that avoids conflicts)"}
+{"example_id": "cc_14032362625", "reason": "edit instructions: writer could not fit 10 valid edits (Close-up rock face with no distinct whole objects shared by both images; the Replace target (and several others) can onl)"}
+{"example_id": "cc_14040356022", "reason": "reserve not promoted: 1 instruction still fails the Qwen check"}
+{"example_id": "cc_1458927090", "reason": "edit instructions: writer could not fit 10 valid edits (Only the bench top, its legs, its holes and a blurry background are shared; the removed leg overlaps the recolored and l)"}
+{"example_id": "cc_165119718", "reason": "edit instructions: writer could not fit 10 valid edits (Only the rose, a tiny ant, a few leaves and a plain background are shared; the second Remove and Replace can only target)"}
+{"example_id": "cc_2041317905", "reason": "edit instructions: writer could not fit 10 valid edits (Single tree (trunk, branches, canopy): the right branch replaced in slot 5 carries the upper-right leaves replaced in sl)"}
+{"example_id": "cc_2075148539", "reason": "edit instructions: writer could not fit 10 valid edits (only the rock is clearly shared (background differs: hazy valley vs fields/river); all rock/hole targets are already res)"}
+{"example_id": "cc_2175186918", "reason": "edit instructions: writer could not fit 10 valid edits (Only the wooden slats are shared (the scenes behind them differ completely), so the slat recolor, thickening, slat remov)"}
+{"example_id": "cc_2303092061", "reason": "edit instructions: writer could not fit 10 valid edits (Only the sun, clouds and sea are shared (the real photo has no beach or headland); with those already used there is no c)"}
+{"example_id": "cc_2307328572", "reason": "edit instructions: writer could not fit 10 valid edits (Feet not visible in the synthetic; the only shared objects are the duck (tail, body, size already edited), water (color )"}
+{"example_id": "cc_2351365515", "reason": "edit instructions: writer could not fit 10 valid edits (Only a baklava slice, a plate and a blurred background are shared; every Remove must cut into the baklava that other edi)"}
+{"example_id": "cc_2410554518", "reason": "edit instructions: writer could not fit 10 valid edits (only cork, striped cloth and two blurred background blobs are shared; no tabletop in real and no free Replace target)"}
+{"example_id": "cc_2424969295", "reason": "edit instructions: writer could not fit 10 valid edits (Only the pancake, its green onions, the white sauce and the griddle are shared (the real one is noodle-heavy); the two R)"}
+{"example_id": "cc_2449476529", "reason": "edit instructions: writer could not fit 10 valid edits (Only the sign, the brick wall and a few leaves are shared; the only remaining Replace target is part of the wall whose b)"}
+{"example_id": "cc_2614560110", "reason": "edit instructions: writer could not fit 10 valid edits (only three shared things (concrete surface, red paint stripe, nail): the nail needs several edits, the stripe is both re)"}
+{"example_id": "cc_2657309983", "reason": "edit instructions: writer could not fit 10 valid edits (Scene is only fireworks on a black sky: the moon is added to the sky that another edit replaces, smoke removal is a weat)"}
+{"example_id": "cc_274066575", "reason": "edit instructions: writer could not fit 10 valid edits (abstract graffiti wall with no discrete objects; every edit targets overlapping paint regions, so the Replace slots have)"}
+{"example_id": "cc_2749612683", "reason": "edit instructions: writer could not fit 10 valid edits (Single rock formation on a black background: every edit targets parts of one rock, the two rocks' shapes differ a lot (s)"}
+{"example_id": "cc_2792337920", "reason": "edit instructions: writer could not fit 10 valid edits (Only a cookie, a text-covered package and a plain surface are shared: there is nothing valid left for two Remove edits ()"}
+{"example_id": "cc_2810959783", "reason": "edit instructions: writer could not fit 10 valid edits (the post is only a tiny strip at the bottom of the real photo; the sign, its border, screws, background and surroundings)"}
+{"example_id": "cc_2860046831", "reason": "edit instructions: writer could not fit 10 valid edits (only one shared subject (the flower) on a blurred background: the stalk removal and the bottom-left rock replacement act)"}
+{"example_id": "cc_288389767", "reason": "edit instructions: writer could not fit 10 valid edits (empty beach; slot 8 removes clouds (weather) and slot 5 replaces sand whose color slot 3 changes; no other shared object)"}
+{"example_id": "cc_29948925", "reason": "edit instructions: writer could not fit 10 valid edits (the moon is the only object (the real photo shows a tiny crescent with no visible craters), so the edits all stack on th)"}
+{"example_id": "cc_3056705743", "reason": "edit instructions: writer could not fit 10 valid edits (Very sparse scene (one text-covered box, a surface, a blurred sign); the background Replace overlaps the sign removal an)"}
+{"example_id": "cc_3073370316", "reason": "edit instructions: writer could not fit 10 valid edits (Abstract dark close-up with almost nothing shared: the real photo shows brownish stair-like blocks, the synthetic a rust)"}
+{"example_id": "cc_3084997153", "reason": "edit instructions: writer could not fit 10 valid edits (Only rocks and water are shared and the rock layouts differ; the water gets a color change, foam removal, wave resize an)"}
+{"example_id": "cc_3173461983", "reason": "edit instructions: writer could not fit 10 valid edits (Only the plate, steak, squash and sauce are shared and the real plate fills the frame (no table), so no clear target is )"}
+{"example_id": "cc_3266116213", "reason": "edit instructions: writer could not fit 10 valid edits (Only grass, distant mountains, sun, clouds and sky are shared; both Removes target clouds and the sun (rule 6) and the b)"}
+{"example_id": "cc_3319886510", "reason": "edit instructions: writer could not fit 10 valid edits (Only a pot, gravel and a blurred concrete background are shared; there is no distinct removable object, so the second Re)"}
+{"example_id": "cc_3343198968", "reason": "edit instructions: writer could not fit 10 valid edits (Only the front cupcake, its sprinkles and two blurry background cupcakes are shared; the edits stack on the frosting and)"}
+{"example_id": "cc_3374092061", "reason": "edit instructions: writer could not fit 10 valid edits (Real shows a small-flowered pink shrub, synthetic shows large pink roses with red buds; apart from the flowers, leaves a)"}
+{"example_id": "cc_3522164429", "reason": "edit instructions: writer could not fit 10 valid edits (No free Replace target: in the synthetic all trees belong to the middle-ground tree line removed by slot 8, and grass, s)"}
+{"example_id": "cc_3537226936", "reason": "edit instructions: writer could not fit 10 valid edits (Only three shared objects (yarn ball, label, surface); the yarn and label each carry several edits, the strand Replace o)"}
+{"example_id": "cc_3603231710", "reason": "edit instructions: writer could not fit 10 valid edits (too few shared removable objects: real has three rolls with basil and shredded filling, synthetic has two plain rolls; t)"}
+{"example_id": "cc_361808398", "reason": "edit instructions: writer could not fit 10 valid edits (the real photo is a close-up of the liquid in which the glass itself is barely visible, so the glass edits (size, tint, )"}
+{"example_id": "cc_3625128157", "reason": "edit instructions: writer could not fit 10 valid edits (only heather hillside and sky; Remove/Replace edits hit heather whose color and size other edits change)"}
+{"example_id": "cc_3634502000", "reason": "edit instructions: writer could not fit 10 valid edits (Only the structure, its hole, the water and the sandy bottom are shared; the Remove/Replace edits unavoidably overlap (p)"}
+{"example_id": "cc_3690716732", "reason": "edit instructions: writer could not fit 10 valid edits (only three jets in an empty sky are shared; the lowest jet must take five edits on its parts, and removing its cockpit c)"}
+{"example_id": "cc_3692281423", "reason": "edit instructions: writer could not fit 10 valid edits (Only a leaf sprig, a diagonal stick and a blurry background are shared; the leaf, stick and background edits overlap (to)"}
+{"example_id": "cc_372308839", "reason": "edit instructions: writer could not fit 10 valid edits (Only two silhouettes, one artwork and a wall are shared; the second Replace must alter the artwork that slots 3, 6, 8 an)"}
+{"example_id": "cc_3725193076", "reason": "edit instructions: writer could not fit 10 valid edits (few distinct shared objects; both Removes hit the same lower-left pine-covered ridge and no other Remove target exists)"}
+{"example_id": "cc_3755254755", "reason": "edit instructions: writer could not fit 10 valid edits (Only one brown textured form (barnacles in the real photo, coral in the synthetic) and a dark background are shared, so )"}
+{"example_id": "cc_3758484117", "reason": "edit instructions: writer could not fit 10 valid edits (The formation layout differs between the images, so only the topmost and rightmost planes can be identified; the topmost)"}
+{"example_id": "cc_376160057", "reason": "edit instructions: writer could not fit 10 valid edits (close-up of one food container; the only shared objects are the container, the food balls, a sticker, a label and herb s)"}
+{"example_id": "cc_3817830217", "reason": "edit instructions: writer could not fit 10 valid edits (no shared object left for the second Make: the real sea is calm (no waves), and rocks, shrubs, people and sea are alread)"}
+{"example_id": "cc_4042526932", "reason": "edit instructions: writer could not fit 10 valid edits (Only a light tower, sky and clouds are shared; two Removes and one Replace must target clouds (rule 6, weather), and the)"}
+{"example_id": "cc_4145198576", "reason": "edit instructions: writer could not fit 10 valid edits (Uniform lichen texture with only twigs as distinct objects; all removes/replaces cut regions of the same lichen that slo)"}
+{"example_id": "cc_4232565630", "reason": "edit instructions: writer could not fit 10 valid edits (Frame-filling grape texture with no distinct whole objects; every edit has to target a corner region of identical grapes)"}
+{"example_id": "cc_4285192556", "reason": "edit instructions: writer could not fit 10 valid edits (an empty beach with only sea, waves, sand and two tiny people: the second Remove (shoreline water), second Replace (hori)"}
+{"example_id": "cc_44451460", "reason": "edit instructions: writer could not fit 10 valid edits (no clear shared Remove target left: the dark rocks are tiny and placed differently, and railing, island, forest and foam)"}
+{"example_id": "cc_4491746568", "reason": "edit instructions: writer could not fit 10 valid edits (the images share only one flower cluster and a blurred background, so the partial removals, the right-side replacement, )"}
+{"example_id": "cc_4552403254", "reason": "reserve not promoted: 1 instruction still fails the Qwen check"}
+{"example_id": "cc_456718059", "reason": "reserve not promoted: 1 instruction still fails the Qwen check"}
+{"example_id": "cc_4606420080", "reason": "edit instructions: writer could not fit 10 valid edits (very few shared objects (left rock, web, stems, small plants): the web gets size, color and hole-removal edits, and the )"}
+{"example_id": "cc_4664938285", "reason": "edit instructions: writer could not fit 10 valid edits (only a globe on a bottle against the sky is shared; the second Remove must target the sun reflection (a lighting edit, r)"}
+{"example_id": "cc_4671360381", "reason": "edit instructions: writer could not fit 10 valid edits (too few shared objects: only a hand, a wine glass and a blurred background; no clear second Remove target, the hand has )"}
+{"example_id": "cc_4700812254", "reason": "real photo stored sideways (missed by the orientation review)"}
+{"example_id": "cc_4754432788", "reason": "edit instructions: writer could not fit 10 valid edits (Only the hand, plush toy, wristband, screen and wall are shared; the real toy is an elephant and the synthetic one a rou)"}
+{"example_id": "cc_492152646", "reason": "edit instructions: writer could not fit 10 valid edits (Single close-up cookie filling the frame (background barely visible in the real photo); all edits stack on the cookie an)"}
+{"example_id": "cc_4933586836", "reason": "edit instructions: writer could not fit 10 valid edits (Only the compass, the plaque and the wall are shared (the DaGama lettering is text): there is no second valid Remove tar)"}
+{"example_id": "cc_4972157641", "reason": "real photo stored sideways (missed by the orientation review)"}
+{"example_id": "cc_5019329912", "reason": "edit instructions: writer could not fit 10 valid edits (Dry grass is the only object shared by both images, so the grass color is set twice, both Makes resize the grass, and th)"}
+{"example_id": "cc_5122634723", "reason": "edit instructions: writer could not fit 10 valid edits (Only the wooden slats, metal beams and a light fixture are shared; the second Remove can only target slats that other ed)"}
+{"example_id": "cc_5210434495", "reason": "edit instructions: writer could not fit 10 valid edits (no low building shared at the tower base; the second Make had to go on the launch tower, which slot 1 already resizes (s)"}
+{"example_id": "cc_5214846698", "reason": "edit instructions: writer could not fit 10 valid edits (Only silhouetted branches, round fruits and the sky are shared; the second Remove and Replace (thorns, twig tips, thinne)"}
+{"example_id": "cc_5551804044", "reason": "edit instructions: writer could not fit 10 valid edits (Sparse architectural close-up (window, arch, ledge, patterned wall); the only remaining second Remove target, the carved)"}
+{"example_id": "cc_5594837404", "reason": "edit instructions: writer could not fit 10 valid edits (close-up of a single penguin: the second penguin is tiny/unclear and the only other shared parts (beak, head, neck patch)"}
+{"example_id": "cc_5695898389", "reason": "edit instructions: writer could not fit 10 valid edits (Only the beamed ceiling, its panels, the side walls and one chandelier are shared; the four extra edits must reuse the w)"}
+{"example_id": "cc_5702166273", "reason": "edit instructions: writer could not fit 10 valid edits (Single bag on a table: the area behind the table is barely visible in the real photo, the bag gets two size edits, and t)"}
+{"example_id": "cc_5756189455", "reason": "edit instructions: writer could not fit 10 valid edits (only poles, steps and central opening; no curved handrail in either image, and speckle removal conflicts with step color)"}
+{"example_id": "cc_5794240141", "reason": "edit instructions: writer could not fit 10 valid edits (open seascape: hill, beach, boat, water, mountains and sky are all already edited, so the only Replace target left (the )"}
+{"example_id": "cc_5827719762", "reason": "edit instructions: writer could not fit 10 valid edits (Too few shared objects (ladder, rock walls, dark opening): the real ladder is a single pole with two planks, so the rung)"}
+{"example_id": "cc_6004662504", "reason": "edit instructions: writer could not fit 10 valid edits (The real photo is a bracket fungus on rotting wood and the synthetic a decaying log; only the wood, moss and a blurred b)"}
+{"example_id": "cc_6097644610", "reason": "edit instructions: writer could not fit 10 valid edits (Only a goat on grass is shared; the two weed-clump Removes overlap the grass replaced in slot 9, and no other shared obj)"}
+{"example_id": "cc_6129879998", "reason": "edit instructions: writer could not fit 10 valid edits (no clear shared Replace target left: the left-side houses are tiny in the real photo, and the fields, hills, trees, moun)"}
+{"example_id": "cc_6139391274", "reason": "edit instructions: writer could not fit 10 valid edits (Only a row of crosses, flags, the moon, grass and sky are shared; the two Removes take single crosses out of the row tha)"}
+{"example_id": "cc_6189729876", "reason": "edit instructions: writer could not fit 10 valid edits (A bare rocky mountainside with few distinct objects: slot 8 removes grass tufts that slots 2 and 6 edit, and slot 9 repl)"}
+{"example_id": "cc_6304432492", "reason": "edit instructions: writer could not fit 10 valid edits (Single sheet of paper on a surface: edits stack on the paper (color and border color, size and thickness, corner cut, cr)"}
+{"example_id": "cc_6378047837", "reason": "edit instructions: writer could not fit 10 valid edits (Uniform wall of small wooden blocks with no distinct objects (the real one is a fine mosaic of tiny tiles); every edit t)"}
+{"example_id": "cc_6437238203", "reason": "edit instructions: writer could not fit 10 valid edits (The ornate dome is the only shared object; the arches and base band (slots 4, 8) are barely present in the synthetic ima)"}
+{"example_id": "cc_6623639779", "reason": "edit instructions: writer could not fit 10 valid edits (Only the snake head/neck and a plain background are shared: the brown object to remove is a branch-like body at the top )"}
+{"example_id": "cc_6748370383", "reason": "edit instructions: writer could not fit 10 valid edits (Only the web, its dew, a small spider and blurred foliage are shared; the second Remove can only cut part of the web tha)"}
+{"example_id": "cc_6852282422", "reason": "edit instructions: writer could not fit 10 valid edits (The real photo shows no ceiling and a balcony where the synthetic image has a staircase; beyond the crowd, walls, wall a)"}
+{"example_id": "cc_6867443931", "reason": "edit instructions: writer could not fit 10 valid edits (too few shared objects: the real photo is a tight crop of dress fabric (no shoulders, armholes, mannequin or visible sti)"}
+{"example_id": "cc_6941569481", "reason": "edit instructions: writer could not fit 10 valid edits (a single palm leaf against blurred foliage and sky; nearly every edit lands on the same leaf, so recolored tips, removed)"}
+{"example_id": "cc_7006636509", "reason": "edit instructions: writer could not fit 10 valid edits (Only a flock of tiny birds against an overcast sky: the bird edits (color of all birds, resizing the right half, removin)"}
+{"example_id": "cc_7061740219", "reason": "edit instructions: writer could not fit 10 valid edits (only a phone on fabric is shared (the real photo is a tight close-up of the keyboard): the key removal overlaps the key )"}
+{"example_id": "cc_7071124903", "reason": "edit instructions: writer could not fit 10 valid edits (background diners barely visible in real; bottle is the only Make target so two Makes overlap)"}
+{"example_id": "cc_7154423688", "reason": "edit instructions: writer could not fit 10 valid edits (The scene is a single bolt on a plain surface: there are not enough separable parts for two Replace and two Remove edits)"}
+{"example_id": "cc_7366624524", "reason": "edit instructions: writer could not fit 10 valid edits (Only a spider and its web are shared on a black background; both Removes cut parts of the web whose silk color slot 6 ch)"}
+{"example_id": "cc_7767395210", "reason": "edit instructions: writer could not fit 10 valid edits (layouts differ and 'largest slice' is ambiguous in synth; most edits pile on one slice and the two Makes overlap)"}
+{"example_id": "cc_7852348864", "reason": "edit instructions: writer could not fit 10 valid edits (Only a bird against clouds: legs are not visible in the real photo and every other removable part (wing tips, tail, beak)"}
+{"example_id": "cc_7998763773", "reason": "edit instructions: writer could not fit 10 valid edits (Only columns, the vaulted ceiling, a stained-glass window and the wood paneling are shared, and each already carries oth)"}
+{"example_id": "cc_8209463279", "reason": "edit instructions: writer could not fit 10 valid edits (Real photo is heavily blurred with few distinct shared objects; the back passage is unclear in the real image and slots )"}
+{"example_id": "cc_8233014874", "reason": "reserve not promoted: 1 instruction still fails the Qwen check"}
+{"example_id": "cc_8246060379", "reason": "edit instructions: writer could not fit 10 valid edits (only a text-covered sign, a chain-link fence and a dark background are shared; there is no clear ground or debris in bot)"}
+{"example_id": "cc_8284581618", "reason": "edit instructions: writer could not fit 10 valid edits (only a wet mirror is shared: the slot 5 Replace still swaps the mirror glass whose reflections slots 4 and 6 edit, and t)"}
+{"example_id": "cc_8468736166", "reason": "edit instructions: writer could not fit 10 valid edits (only water, foreground rocks and a thin distant skyline are shared; the second Replace and second Remove must target tin)"}
+{"example_id": "cc_8757390960", "reason": "edit instructions: writer could not fit 10 valid edits (no clear shared second Remove target: the real photo has no gray rocks, and egg, moss, straws and baby birds are already)"}
+{"example_id": "cc_8807759668", "reason": "edit instructions: writer could not fit 10 valid edits (few shared objects (one tartlet, the blurred tartlets behind it, the surface): every Remove/Replace target is already ed)"}
+{"example_id": "cc_9363307909", "reason": "edit instructions: writer could not fit 10 valid edits (The central marigold's center is not visible in the real photo, and the other shared objects (top and right marigolds, p)"}
+{"example_id": "cc_9404204415", "reason": "edit instructions: writer could not fit 10 valid edits (Only a necklace, two sets of text cards and a purple surface are shared; the necklace carries color, size, piece-shape a)"}
+{"example_id": "cc_9668268035", "reason": "edit instructions: writer could not fit 10 valid edits (Close-up of one lettered balloon envelope: nearly all ten edits target that envelope, the fabric-texture Replace overlap)"}
+{"example_id": "cc_9686489559", "reason": "edit instructions: writer could not fit 10 valid edits (Only a single fish in open water is shared; the tail-fin enlargement overlaps the whole-fish enlargement and the lower f)"}
+{"example_id": "cc_9739525425", "reason": "edit instructions: writer could not fit 10 valid edits (only a text-covered noodle cup, a pastry, a plastic bag and the surface are shared; the pastry filling is not visible in)"}
+{"example_id": "cc_9941513235", "reason": "edit instructions: writer could not fit 10 valid edits (Besides the graffiti (text, not editable) only the brick wall, its concrete base and the ground are shared; the Removes )"}

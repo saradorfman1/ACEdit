@@ -1,0 +1,22 @@
+{
+  "docci_images": 1100,
+  "gedit_unique_inputs": 604,
+  "max_clip_cosine_to_gedit": 0.8904,
+  "min_phash_distance_to_gedit": 12,
+  "gedit_hits": [],
+  "internal_pairs": [
+    {
+      "a": "cc_8604441336",
+      "b": "cc_9941513235",
+      "a_reserve": true,
+      "b_reserve": true,
+      "phash_distance": 10,
+      "clip_cosine": 0.2925
+    }
+  ],
+  "thresholds": {
+    "phash_max_distance": 10,
+    "clip_gedit": 0.92,
+    "clip_internal": 0.95
+  }
+}

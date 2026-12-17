@@ -1,0 +1,13 @@
+{
+ "_doc": "Issues reported by writer agents but not marked with a note in their output. 'conflict': slot(s) to send to the rewrite round with a reviewer reason (matched by a phrase of the instruction). 'sideways': real photo stored sideways and missed by the orientation review -> rotate + recaption + regenerate, or drop.",
+ "conflict": {
+  "cc_7998763773": {"match": "carved capitals", "reason": "removes the capitals of the columns that another edit recolors (rule 2)"},
+  "cc_161512367": {"match": "rim", "reason": "removes the rim of the front tray that other edits enlarge and put tongs across (rule 2)"},
+  "cc_107536203": {"match": "back half of the crowd", "reason": "removing the back of the crowd also removes candles that two other edits recolor and enlarge (rule 2)"}
+ },
+ "conflict_round2": {
+  "cc_8318903741": {"match": "blue straw", "reason": "places the peanuts next to the blue straw that slot 8 removes (rule 2)"},
+  "cc_5465966640": {"match": "in the white coat", "reason": "refers to the woman by her coat color, which slot 1 changes (rule 2)"}
+ },
+ "sideways": ["cc_4700812254", "cc_4972157641"]
+}

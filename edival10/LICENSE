@@ -1,0 +1,35 @@
+EdiVal-10 is released under two licenses.
+
+1. Data -- edival10.jsonl, sources.sha256, PROMPTS.md and the Hugging Face copy of the chains: Creative Commons
+   Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode
+   Copyright (c) 2026 Sara Dorfman, Nir Goren, Gal Barak, Daniel Cohen-Or, Or Patashnik.
+
+2. Code -- build_images.py, evaluate.py and hf/build_hf.py: MIT License, below.
+
+Third-party material, not covered by either grant above:
+
+- The source photos come from GEdit-Bench (Step1X-Edit, https://huggingface.co/datasets/stepfun-ai/GEdit-Bench,
+  MIT license), center-cropped and resized to 1024x1024, and remain under GEdit-Bench's terms.
+- The three judge prompts in evaluate.py (PROMPT_QUALITY, PROMPT_CONSISTENCY, PROMPT_INSTRUCTION) are copied unchanged
+  from KRIS-Bench (https://github.com/mercurystraw/Kris_Bench, utils/prompts.py @cf14752) and remain under its
+  Apache License 2.0, copyright the KRIS-Bench authors. A copy of that license is in LICENSE-APACHE-2.0.
+- The object-listing prompt quoted in PROMPTS.md is EdiVal's (https://github.com/TianyuCodings/EdiVal, commit 96d34b0),
+  reproduced with attribution so the build can be followed. It belongs to the EdiVal authors; the EdiVal repository
+  states no license, so the CC BY grant above does not extend to it.
+
+MIT License
+
+Copyright (c) 2026 Sara Dorfman, Nir Goren, Gal Barak, Daniel Cohen-Or, Or Patashnik
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

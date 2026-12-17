@@ -1,0 +1,19 @@
+# The environment of the paper's FIBO 2.0 runs (Python 3.12; docs/fibo2_port.md). diffusers 0.42 is the first release
+# with BriaFibo2Pipeline. Install torch first from the CUDA-specific index (env/README.md); the runs used
+# torch==2.9.1 and torchvision==0.24.1 from the cu128 index.
+
+diffusers==0.42.1
+transformers==5.22.1
+accelerate==1.15.0
+safetensors==0.8.0
+huggingface_hub==1.33.0
+numpy==2.5.4
+pillow==13.0.0
+peft==0.21.2
+bria_vgl==0.10.1
+wandb==0.31.0
+lpips==0.1.4
+scikit-image==0.26.0
+imageio==2.38.1
+imageio-ffmpeg==0.7.0
+pytest

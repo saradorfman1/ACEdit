@@ -1,0 +1,24 @@
+# project-local environment and caches -- not committed, recreated from env/
+.venv/
+.cache/
+
+# diagnostic outputs and logs -- reproducible, not committed
+outputs/
+slurm_logs/
+
+# training/validation images -- downloaded from the GitHub release (see README.md)
+manifests/images/
+
+# EdiVal-10 source photos -- downloaded from the GitHub release or rebuilt by edival10/build_images.py
+edival10/images/
+
+# slurm scripts are local-only; keep just the recommended 9B / CFG 2 launch script
+slurm/*.sbatch
+!slurm/train_9bs_cfg2_cumulative.sbatch
+
+__pycache__/
+*.pyc
+
+# DOCCI / CommonCatalog images (docs/training_data.md) and checkpoints downloaded from Hugging Face (README.md)
+data/
+*.pt

@@ -1,0 +1,44 @@
+# The environment of the paper's FLUX.2 runs (Python 3.12): training, inference, validation, the post-hoc scorers
+# and the tests. FIBO needs its own environment: env/requirements-fibo.txt.
+#
+# torch is NOT listed here: install it first, in its own command, from the CUDA-specific PyTorch index (see
+# env/README.md). The paper's runs used torch==2.7.1 and torchvision==0.22.1 from the cu128 index.
+
+diffusers==0.38.0
+transformers==5.9.0
+accelerate==1.13.0
+safetensors==0.8.0
+huggingface_hub==1.16.1
+numpy==2.4.6
+pillow==12.2.0
+
+# LoRA (EDITING_DMD_DESIGN.md section 3 / section 12 stage 9): generator and
+# fake_score are trained with LoRA over frozen base weights; real_score is
+# fully frozen with no LoRA. Flux2Transformer2DModel.add_adapter() (used by
+# editing_dmd/lora_setup.py) requires PEFT.
+peft==0.20.0
+
+# Optional real-time scalar logging (scripts/train_editing_dmd.py's
+# --wandb-project flag only -- never imported under editing_dmd/).
+wandb==0.29.0
+
+# Optional video export (scripts/make_edit_video.py only -- never imported
+# under editing_dmd/). imageio-ffmpeg bundles its own ffmpeg binary, so no
+# system ffmpeg install is required.
+imageio==2.37.4
+imageio-ffmpeg==0.6.0
+
+# Preservation metrics for "no-op" validation examples
+# (editing_dmd/preservation_metrics.py, used by
+# scripts/train_editing_dmd.py::run_validation only when a validation
+# manifest actually contains a "no-op"-typed entry). CLIP itself reuses the
+# transformers pin above.
+lpips==0.1.4
+scikit-image==0.26.0
+
+# Tests: python -m pytest scripts/tests, then each ablations/<dir> in its own run (their modules share names).
+pytest
+
+# Optional: the DOCCI / CommonCatalog data scripts (docs/training_data.md) also need scipy and pyarrow, and
+# scripts/select_docci.py the anthropic client:
+#   scipy==1.18.1 pyarrow anthropic

@@ -1,0 +1,53 @@
+{
+ "candidates_labelled": 10827,
+ "eligible_after_filters": 10455,
+ "supply": {
+  "people": 3091,
+  "groups_events": 1460,
+  "urban": 2315,
+  "nature": 1230,
+  "indoor": 792,
+  "animals": 1122,
+  "food": 445
+ },
+ "main": {
+  "food": 100,
+  "indoor": 150,
+  "animals": 100,
+  "nature": 150,
+  "groups_events": 150,
+  "urban": 150,
+  "people": 200
+ },
+ "reserve": {
+  "food": 24,
+  "indoor": 55,
+  "animals": 20,
+  "nature": 70,
+  "groups_events": 20,
+  "urban": 27,
+  "people": 25
+ },
+ "flags_main": {
+  "text_dominant": 41,
+  "vehicle_focus": 60,
+  "face_prominent": 62
+ },
+ "portrait_main": 196,
+ "blocks_touched": 361,
+ "uploaders": 1073,
+ "args": {
+  "cache_dir": ".cache/commoncatalog",
+  "labels": "manifests/commoncatalog/labels.jsonl",
+  "merge_labels": "None",
+  "classifier": "claude-sonnet subagents (BLIP2 caption + title + tags)",
+  "output": "manifests/commoncatalog/selection.jsonl",
+  "targets": "people=200,groups_events=150,urban=150,nature=150,indoor=150,animals=100,food=100",
+  "reserve_frac": "0.1",
+  "extra_reserve": "nature=55,indoor=40,food=14,urban=12,animals=10,people=5,groups_events=5",
+  "max_per_uploader": "2",
+  "max_vehicle": "60",
+  "max_text_dominant": "60",
+  "seed": "0"
+ }
+}
