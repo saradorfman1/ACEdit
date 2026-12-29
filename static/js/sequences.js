@@ -647,5 +647,51 @@ window.SEQUENCES = {
     "text": "Add a duck in the river"
    }
   ]
+ },
+ "giraffe": {
+  "title": "Giraffes (EdiVal-10 chain 352)",
+  "turns": 10,
+  "instructions": [
+   {
+    "kind": "edit",
+    "text": "Paint the wooden door on the left side blue"
+   },
+   {
+    "kind": "edit",
+    "text": "Make the height measurement sign on the upper left look like brushed metal"
+   },
+   {
+    "kind": "edit",
+    "text": "Change the color of the height measurement sign on the upper left to green"
+   },
+   {
+    "kind": "edit",
+    "text": "Hang a black lantern on the gray metal wall at the upper right"
+   },
+   {
+    "kind": "edit",
+    "text": "Add a small cork notice board on the gray metal wall at the right, a little below the top"
+   },
+   {
+    "kind": "edit",
+    "text": "Add a round wall clock on the gray metal wall at the middle right"
+   },
+   {
+    "kind": "edit",
+    "text": "Make the door on the left side look like it is made of steel"
+   },
+   {
+    "kind": "edit",
+    "text": "Replace the sign on the upper left wall with a framed poster"
+   },
+   {
+    "kind": "edit",
+    "text": "Mount a red fire extinguisher on the lower part of the gray metal wall on the right"
+   },
+   {
+    "kind": "edit",
+    "text": "Add a small brass padlock on the lower part of the door on the left side"
+   }
+  ]
  }
 };

@@ -215,27 +215,13 @@
       two <em>anchor</em> objects that no instruction edits or mentions, so preservation can be checked against the
       source photo after every turn.
     </p>
-    <div class="ed-example">
-      <figure class="ed-photo">
-        <img src="static/images/edival10_example.webp" alt="Chain 352: two giraffes stepping out of a barn door; the baby giraffe is outlined as the anchor" width="720" height="720" loading="lazy">
-        <figcaption>Chain 352. Dashed box: the anchor (the baby giraffe), which no instruction edits or mentions.</figcaption>
-      </figure>
-      <div class="ed-chain">
-        <p class="ed-chain-label">Ten instructions, each applied to the previous result</p>
-        <ol>
-          <li>Paint the wooden door on the left side blue.</li>
-          <li>Make the height measurement sign on the upper left look like brushed metal.</li>
-          <li>Change the color of the height measurement sign on the upper left to green.</li>
-          <li>Hang a black lantern on the gray metal wall at the upper right.</li>
-          <li>Add a small cork notice board on the gray metal wall at the right, a little below the top.</li>
-          <li>Add a round wall clock on the gray metal wall at the middle right.</li>
-          <li>Make the door on the left side look like it is made of steel.</li>
-          <li>Replace the sign on the upper left wall with a framed poster.</li>
-          <li>Mount a red fire extinguisher on the lower part of the gray metal wall on the right.</li>
-          <li>Add a small brass padlock on the lower part of the door on the left side.</li>
-        </ol>
-      </div>
-    </div>
+    <figure class="figure ed-viewer">
+      <div class="turn-viewer" data-seq="giraffe" data-autoplay="true"></div>
+      <figcaption>
+        Chain 352, all ten edits, before (left) and after (right) our fine-tuning, with the same seed. The dashed box
+        marks the anchor, the baby giraffe, which no instruction edits or mentions: it should look the same in every turn.
+      </figcaption>
+    </figure>
     <div class="ed-metrics">
       <p><strong>Quality.</strong> A judge rates the final image&rsquo;s quality, and |&Delta;HPS| measures how much the
         HPSv3 score changes from turn 1 to turn 10.</p>
