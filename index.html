@@ -217,22 +217,22 @@
     </p>
     <div class="ed-example">
       <figure class="ed-photo">
-        <img src="static/images/edival10_example.webp" alt="Chain 159: an orange cat lying on a red blanket on a gray couch; the bookshelf at the top right is outlined as the anchor" width="720" height="720" loading="lazy">
-        <figcaption>Chain 159. Dashed box: the anchor (the bookshelf), which must stay unchanged.</figcaption>
+        <img src="static/images/edival10_example.webp" alt="Chain 352: two giraffes stepping out of a barn door; the baby giraffe is outlined as the anchor" width="720" height="720" loading="lazy">
+        <figcaption>Chain 352. Dashed box: the anchor (the baby giraffe), which no instruction edits or mentions.</figcaption>
       </figure>
       <div class="ed-chain">
         <p class="ed-chain-label">Ten instructions, each applied to the previous result</p>
         <ol>
-          <li>Add a small gray toy mouse on the couch below the orange tabby cat.</li>
-          <li>Add a small yellow rubber duck on the couch below the fleece red blanket.</li>
-          <li>Change the color of the fleece red blanket to green.</li>
-          <li>Add a ball of blue yarn on the couch in the lower left corner.</li>
-          <li>Make the green blanket look like shiny satin instead of fleece.</li>
-          <li>Add a closed paperback book lying on the couch in the lower right corner.</li>
-          <li>Change the color of the orange tabby cat to white.</li>
-          <li>Replace the green satin blanket with a patterned quilt.</li>
-          <li>Add a small wrapped gift box on the gray couch seat at the right edge.</li>
-          <li>Make the white cat look like a soft plush stuffed toy.</li>
+          <li>Paint the wooden door on the left side blue.</li>
+          <li>Make the height measurement sign on the upper left look like brushed metal.</li>
+          <li>Change the color of the height measurement sign on the upper left to green.</li>
+          <li>Hang a black lantern on the gray metal wall at the upper right.</li>
+          <li>Add a small cork notice board on the gray metal wall at the right, a little below the top.</li>
+          <li>Add a round wall clock on the gray metal wall at the middle right.</li>
+          <li>Make the door on the left side look like it is made of steel.</li>
+          <li>Replace the sign on the upper left wall with a framed poster.</li>
+          <li>Mount a red fire extinguisher on the lower part of the gray metal wall on the right.</li>
+          <li>Add a small brass padlock on the lower part of the door on the left side.</li>
         </ol>
       </div>
     </div>
@@ -252,20 +252,23 @@
           <tr><th scope="col">Backbone</th><th scope="col">Method</th><th scope="col">Quality&nbsp;&uarr;</th><th scope="col">|&Delta;HPS|&nbsp;&darr;</th><th scope="col">Preservation&nbsp;&uarr;</th><th scope="col">Anchor DINO&nbsp;&darr;</th><th scope="col">Background LPIPS&nbsp;&darr;</th><th scope="col">Editing&nbsp;&uarr;</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="rowgroup" rowspan="2">FLUX.2 Klein Base 9B</th><td class="method">Base model</td><td>1.42</td><td>3.18</td><td>1.08</td><td>.659</td><td>.531</td><td>3.10</td></tr>
-          <tr><td class="method">MT-OPSD</td><td>1.95</td><td>2.55</td><td>1.29</td><td>.506</td><td>.456</td><td>3.16</td></tr>
-          <tr class="group-start"><th scope="rowgroup" rowspan="1">VINCIE-7B</th><td class="method">VINCIE</td><td>2.08</td><td>2.18</td><td>2.87</td><td>.367</td><td>.373</td><td>2.98</td></tr>
-          <tr class="group-start"><th scope="rowgroup" rowspan="5">FLUX.2 Klein 9B</th><td class="method">Base model</td><td>2.74</td><td>0.78</td><td>3.03</td><td>.314</td><td>.351</td><td>3.30</td></tr>
-          <tr><td class="method">+ Emu Edit</td><td>2.85</td><td><strong>0.16</strong></td><td>3.52</td><td>.176</td><td>.232</td><td>3.23</td></tr>
-          <tr><td class="method">+ VAE-LFA</td><td>2.76</td><td>0.86</td><td>2.99</td><td>.293</td><td>.314</td><td>3.21</td></tr>
-          <tr><td class="method">+ FreqEdit</td><td>2.84</td><td>0.83</td><td>3.18</td><td>.283</td><td>.331</td><td>3.38</td></tr>
-          <tr class="is-ours"><td class="method">ACEdit</td><td><strong>3.35</strong></td><td>0.23</td><td><strong>3.97</strong></td><td><strong>.163</strong></td><td><strong>.217</strong></td><td><strong>3.41</strong></td></tr>
-          <tr class="group-start"><th scope="rowgroup" rowspan="2">FIBO 2.0 Edit Turbo</th><td class="method">Base model</td><td>3.46</td><td>0.26</td><td>4.17</td><td>.189</td><td>.301</td><td><strong>4.18</strong></td></tr>
-          <tr class="is-ours"><td class="method">ACEdit</td><td><strong>3.47</strong></td><td><strong>0.01</strong></td><td><strong>4.72</strong></td><td><strong>.119</strong></td><td><strong>.192</strong></td><td>4.16</td></tr>
+          <tr><th scope="rowgroup" rowspan="2">FLUX.2 Klein Base 9B</th><td class="method">Base model</td><td>1.42</td><td>3.17</td><td>1.08</td><td>.660</td><td>.531</td><td>3.10</td></tr>
+          <tr><td class="method">MT-OPSD</td><td>1.95</td><td>2.54</td><td>1.29</td><td>.505</td><td>.455</td><td>3.16</td></tr>
+          <tr class="group-start"><th scope="rowgroup" rowspan="2">FLUX.2 Klein Base 9B,<br><span class="sub">TailSteer&rsquo;s sampler</span></th><td class="method">Base model</td><td>2.00</td><td>1.91</td><td>1.37</td><td>.484</td><td>.453</td><td>3.23</td></tr>
+          <tr><td class="method">TailSteer</td><td>2.98</td><td>0.81</td><td>3.31</td><td>.267</td><td>.309</td><td>3.29</td></tr>
+          <tr class="group-start"><th scope="rowgroup" rowspan="1">VINCIE-7B</th><td class="method">VINCIE</td><td>2.08</td><td>2.17</td><td>2.88</td><td>.366</td><td>.373</td><td>2.98</td></tr>
+          <tr class="group-start"><th scope="rowgroup" rowspan="6">FLUX.2 Klein 9B</th><td class="method">Base model</td><td>2.73</td><td>0.78</td><td>3.03</td><td>.314</td><td>.351</td><td>3.31</td></tr>
+          <tr><td class="method">+ Emu Edit</td><td>2.85</td><td><strong>0.15</strong></td><td>3.52</td><td>.177</td><td>.232</td><td>3.24</td></tr>
+          <tr><td class="method">+ VAE-LFA</td><td>2.75</td><td>0.85</td><td>3.00</td><td>.293</td><td>.314</td><td>3.22</td></tr>
+          <tr><td class="method">+ FreqEdit</td><td>2.83</td><td>0.82</td><td>3.18</td><td>.283</td><td>.331</td><td><u>3.39</u></td></tr>
+          <tr><td class="method">+ D&eacute;j&agrave;-VAE</td><td><u>3.13</u></td><td>0.33</td><td><u>3.62</u></td><td><u>.166</u></td><td><u>.226</u></td><td>3.29</td></tr>
+          <tr class="is-ours"><td class="method">ACEdit</td><td><strong>3.35</strong></td><td><u>0.23</u></td><td><strong>3.96</strong></td><td><strong>.162</strong></td><td><strong>.217</strong></td><td><strong>3.41</strong></td></tr>
+          <tr class="group-start"><th scope="rowgroup" rowspan="2">FIBO 2.0 Edit Turbo</th><td class="method">Base model</td><td><strong>3.46</strong></td><td>0.25</td><td>4.17</td><td>.188</td><td>.301</td><td><strong>4.18</strong></td></tr>
+          <tr class="is-ours"><td class="method">ACEdit</td><td><strong>3.46</strong></td><td><strong>0.01</strong></td><td><strong>4.71</strong></td><td><strong>.118</strong></td><td><strong>.192</strong></td><td>4.16</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="caption">Bold marks the best result per model family (FLUX.2, FIBO). To add a method to the leaderboard, run
+    <p class="caption">Table 1 of the paper. Bold marks the best result per model family (FLUX.2, FIBO), and underline the second best within FLUX.2. To add a method to the leaderboard, run
       <a href="https://github.com/saradorfman1/ACEdit/tree/main/edival10" target="_blank" rel="noopener">the evaluation script</a>
       and open an issue or a pull request with its summary.</p>
   </section>

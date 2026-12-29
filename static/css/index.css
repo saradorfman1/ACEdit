@@ -442,3 +442,5 @@ pre.bibtex {
   .results th, .results td { padding: 8px 7px; }
   pre.bibtex { font-size: 11.5px; padding: 14px; }
 }
+.results tbody th .sub { font-weight: 400; color: var(--muted); font-size: 13px; }
+.results u { text-decoration-thickness: 1px; text-underline-offset: 3px; }
