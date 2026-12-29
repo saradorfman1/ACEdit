@@ -41,9 +41,8 @@ pushes the student toward the teacher's clean distribution. No ground-truth targ
 
 ## Results on EdiVal-10
 
-After 10 cumulative edits, mean over the released benchmark's 250 chains (anchor DINO over the 147 chains with a
-usable anchor; the paper's Table 1 used 252 chains, and the two dropped from the release move no number by more than
-0.01). KRIS scores are 1-5 (Gemma-4-31B judge with
+After 10 cumulative edits, mean over the released benchmark's 250 chains (the paper's Table 1 used 252; the two
+chains dropped from the release move no number by more than 0.01). KRIS scores are 1-5 (Gemma-4-31B judge with
 KRIS-Bench's prompts). Bold marks the better of each pair.
 
 | Backbone | Method | Quality KRIS ↑ | \|ΔHPS\| ↓ | Preservation KRIS ↑ | Anchor DINO ↓ | Background LPIPS ↓ | Editing KRIS ↑ |
