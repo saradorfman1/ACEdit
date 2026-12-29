@@ -10,6 +10,13 @@
   <meta property="og:title" content="ACEdit: Stable Multi-Turn Image Editing via Asymmetric Conditioning">
   <meta property="og:description" content="Training an image editor on its own outputs, supervised by a teacher anchored to the original image, so it stays stable across long multi-turn editing sequences.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saradorfman1.github.io/ACEdit/">
+  <meta property="og:image" content="https://saradorfman1.github.io/ACEdit/static/images/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FLUX.2 Klein and ACEdit over 20 editing turns of the same picnic scene">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://saradorfman1.github.io/ACEdit/static/images/social.jpg">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="static/images/favicon-32.png">
@@ -29,7 +36,7 @@
   <p class="authors">
     <span class="author"><a href="https://scholar.google.com/citations?user=QWY7OskAAAAJ" target="_blank" rel="noopener">Sara&nbsp;Dorfman</a><sup>*</sup></span>
     <span class="author"><a href="https://nirgoren.github.io/" target="_blank" rel="noopener">Nir&nbsp;Goren</a><sup>*</sup></span>
-    <span class="author"><span class="author-name">Gal&nbsp;Barak</span><sup>*</sup></span>
+    <span class="author"><a href="https://scholar.google.com/citations?user=vE7HLwIAAAAJ" target="_blank" rel="noopener">Gal&nbsp;Barak</a><sup>*</sup></span>
     <span class="author"><a href="https://danielcohenor.com/" target="_blank" rel="noopener">Daniel&nbsp;Cohen&#8209;Or</a></span>
     <span class="author"><a href="https://orpatashnik.github.io/" target="_blank" rel="noopener">Or&nbsp;Patashnik</a></span>
   </p>
@@ -198,6 +205,41 @@
         </button>
       </div>
     </div>
+  </section>
+
+  <!-- ============================== Quantitative ============================== -->
+  <section class="card">
+    <div class="card-head"><h2>EdiVal-10</h2></div>
+    <p class="prose">
+      Scores after ten cumulative edits, averaged over the 250 chains of our
+      <a href="https://huggingface.co/datasets/ACEdit/EdiVal-10" target="_blank" rel="noopener">EdiVal-10 benchmark</a>.
+      ACEdit fine-tunes both a FLUX.2 Klein and a FIBO editor. The judge scores (Quality, Preservation, Editing) range from 1 to 5.
+    </p>
+    <div class="table-wrap">
+      <table class="results">
+        <thead>
+          <tr><th scope="col">Backbone</th><th scope="col">Method</th><th scope="col">Quality&nbsp;&uarr;</th><th scope="col">|&Delta;HPS|&nbsp;&darr;</th><th scope="col">Preservation&nbsp;&uarr;</th><th scope="col">Anchor DINO&nbsp;&darr;</th><th scope="col">Background LPIPS&nbsp;&darr;</th><th scope="col">Editing&nbsp;&uarr;</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="2">FLUX.2 Klein 9B</th><td class="method">Base model</td><td>2.74</td><td>0.78</td><td>3.03</td><td>.314</td><td>.351</td><td>3.30</td></tr>
+          <tr class="is-ours"><td class="method">ACEdit</td><td><strong>3.35</strong></td><td><strong>0.23</strong></td><td><strong>3.97</strong></td><td><strong>.163</strong></td><td><strong>.217</strong></td><td><strong>3.41</strong></td></tr>
+          <tr class="group-start"><th scope="rowgroup" rowspan="2">FIBO 2.0 Edit Turbo</th><td class="method">Base model</td><td>3.46</td><td>0.26</td><td>4.17</td><td>.189</td><td>.301</td><td><strong>4.18</strong></td></tr>
+          <tr class="is-ours"><td class="method">ACEdit</td><td><strong>3.47</strong></td><td><strong>0.01</strong></td><td><strong>4.72</strong></td><td><strong>.119</strong></td><td><strong>.192</strong></td><td>4.16</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="caption">Bold marks the better model of each pair. The dataset card lists the full leaderboard, including MT-OPSD, VINCIE and training-free baselines.</p>
+  </section>
+
+  <!-- ============================== BibTeX ============================== -->
+  <section class="card" id="bibtex">
+    <div class="card-head bib-head"><h2>BibTeX</h2><button type="button" class="copy-btn" data-copy="bibtex-code">Copy</button></div>
+    <pre class="bibtex"><code id="bibtex-code">@article{dorfman2026acedit,
+  title   = {ACEdit: Stable Multi-Turn Image Editing via Asymmetric Conditioning},
+  author  = {Dorfman, Sara and Goren, Nir and Barak, Gal and Cohen-Or, Daniel and Patashnik, Or},
+  journal = {arXiv preprint arXiv:2610.22328},
+  year    = {2026}
+}</code></pre>
   </section>
 
 </main>

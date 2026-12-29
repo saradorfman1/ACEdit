@@ -370,5 +370,15 @@
     document.querySelectorAll(".drift-strip").forEach(buildDriftStrip);
 
     document.querySelectorAll(".carousel").forEach(buildCarousel);
+
+    document.querySelectorAll(".copy-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const text = document.getElementById(btn.dataset.copy).textContent;
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = "Copied";
+          setTimeout(() => { btn.textContent = "Copy"; }, 1500);
+        });
+      });
+    });
   });
 })();
