@@ -48,12 +48,11 @@ a chain of ten cumulative local edits. The edits span eight types, mostly adding
 the material of objects. Each chain also reserves one or two *anchor* objects that no instruction edits or mentions,
 so preservation can be checked against the source photo after every turn.
 
-<table>
-<tr>
-<td width="42%"><img src="assets/edival10_example.jpg" alt="Chain 352: two giraffes stepping out of a barn door; the baby giraffe is outlined as the anchor"></td>
-<td>
+![EdiVal-10 chain 352 over all ten edits: FLUX.2 Klein 9B (top) and ACEdit (bottom), with the anchor outlined](assets/edival10_example.jpg)
 
-**Chain 352.** Ten instructions, each applied to the previous result. Dashed box: the anchor (the baby giraffe), which no instruction edits or mentions.
+*Chain 352, all ten edits, before (top) and after (bottom) ACEdit fine-tuning, with the same seed. The dashed box
+marks the anchor, the baby giraffe, which no instruction edits or mentions: it should look the same in every turn.
+The instructions, each applied to the previous result:*
 
 1. Paint the wooden door on the left side blue.
 2. Make the height measurement sign on the upper left look like brushed metal.
@@ -65,10 +64,6 @@ so preservation can be checked against the source photo after every turn.
 8. Replace the sign on the upper left wall with a framed poster.
 9. Mount a red fire extinguisher on the lower part of the gray metal wall on the right.
 10. Add a small brass padlock on the lower part of the door on the left side.
-
-</td>
-</tr>
-</table>
 
 Each chain is scored on three aspects:
 
