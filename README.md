@@ -2,7 +2,7 @@
 
 # ACEdit: Stable Multi-Turn Image Editing via Asymmetric Conditioning
 
-[Sara Dorfman](https://scholar.google.com/citations?user=QWY7OskAAAAJ)\*, [Nir Goren](https://nirgoren.github.io/)\*, Gal Barak\*,
+[Sara Dorfman](https://scholar.google.com/citations?user=QWY7OskAAAAJ)\*, [Nir Goren](https://nirgoren.github.io/)\*, [Gal Barak](https://scholar.google.com/citations?user=vE7HLwIAAAAJ)\*,
 [Daniel Cohen-Or](https://danielcohenor.com/), [Or Patashnik](https://orpatashnik.github.io/)
 
 Tel Aviv University &nbsp;·&nbsp; \* equal contribution
