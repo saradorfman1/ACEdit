@@ -286,7 +286,7 @@
         inner.insertAdjacentHTML("beforeend",
           '<div class="rg-arc-wrap" aria-hidden="true">' +
           '<svg class="rg-arc" viewBox="0 0 100 20" preserveAspectRatio="none">' +
-          '<path d="M0,20 C18,1 82,1 100,20" vector-effect="non-scaling-stroke"/></svg>' +
+          '<path d="M3,20 C5,3 62,-1 96,17" vector-effect="non-scaling-stroke"/></svg>' +
           '<span class="rg-arrow"></span></div>');
         instr.append(inner);
       } else {
