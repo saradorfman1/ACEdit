@@ -33,7 +33,7 @@ real_score, gradient checkpointing on ALL THREE transformers
 `.backward()` internally with no seam to offload between forward and
 backward without modifying those modules, which this diagnostic does not do), a
 reduced `--test-image-size`, and `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`
-(set in the sbatch script). Running several steps back-to-back adds no new
+(set it in the environment before training). Running several steps back-to-back adds no new
 memory-scaling concern beyond a single step: AdamW's persistent per-
 parameter state is allocated once (on the first `.step()`) and reused, not
 re-allocated per step.

@@ -400,9 +400,8 @@ def dedupe(rows: list[dict]) -> list[dict]:
     """Collapse rows that share a `row_key`, keeping the last occurrence.
 
     Needed because the same `--out` file can legitimately be written by two
-    jobs at once -- the intended pattern when a run is queued on a scarce
-    partition and simultaneously on a preemptible one, so whichever starts
-    first wins. Both start from the same resume set, so a brief overlap
+    jobs at once -- e.g. when the same scoring run is started on two
+    machines so that whichever starts first wins. Both start from the same resume set, so a brief overlap
     produces duplicate keys; their metric values agree except for
     cross-device float drift, but a duplicate would still be counted twice
     in a mean. Line-level appends are atomic, so no row is ever torn.

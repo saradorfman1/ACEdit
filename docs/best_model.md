@@ -1,7 +1,7 @@
 # Base-recipe model (before STAC)
 
 > Historical record. The paper's models are the STAC runs in the README's
-> [Paper models](../README.md#paper-models) section. This page documents the
+> [Training the paper models](../README.md#training-the-paper-models) section. This page documents the
 > earlier base-recipe run, generator update 100 from
 > `real_score_9b_student_v1/run_g2_cumulative`, whose checkpoints
 > (`acedit_generator_update_0100.pt`, `acedit_full_checkpoint_update_0100.pt`)

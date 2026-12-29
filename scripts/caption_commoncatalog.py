@@ -21,12 +21,12 @@ reserve) gets two greedy-decoded Qwen2.5-VL passes on the prepared
 Sharding: `--num-shards N --shard-index i` takes every N-th image starting
 at i. Per-shard records are appended to
 `<output-dir>/shard_XXX.jsonl`, and images already recorded are skipped, so
-a preempted task just resubmits. `--merge` combines the shards into
+an interrupted shard can simply be rerun. `--merge` combines the shards into
 `manifests/commoncatalog/captions.jsonl` once all are done.
 
-Usage (one process per shard, e.g. a SLURM array):
+Usage (one process per shard):
 
-    python scripts/caption_commoncatalog.py --num-shards 10 --shard-index $SLURM_ARRAY_TASK_ID
+    python scripts/caption_commoncatalog.py --num-shards 10 --shard-index <i>
     python scripts/caption_commoncatalog.py --merge
 """
 
