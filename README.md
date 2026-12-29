@@ -39,21 +39,71 @@ trainable auxiliary editor. Both are conditioned on the clean source image *I*�
 on the student's drifted outputs. The difference between their predictions (distribution matching distillation)
 pushes the student toward the teacher's clean distribution. No ground-truth target images are needed.
 
-## Results on EdiVal-10
+## The EdiVal-10 benchmark
 
-After 10 cumulative edits, mean over the released benchmark's 250 chains (the paper's Table 1 used 252; the two
-chains dropped from the release move no number by more than 0.01). KRIS scores are 1-5 (Gemma-4-31B judge with
-KRIS-Bench's prompts). Bold marks the better of each pair.
+Drift becomes visible only after several turns, so we evaluate on
+[EdiVal-10](https://huggingface.co/datasets/ACEdit/EdiVal-10), a benchmark we release. It extends
+[EdiVal](https://github.com/TianyuCodings/EdiVal) from 3 turns to 10: 250 real photographs from GEdit-Bench, each with
+a chain of ten cumulative local edits. The edits span eight types, mostly adding, recoloring, replacing and changing
+the material of objects. Each chain also reserves one or two *anchor* objects that no instruction edits or mentions,
+so preservation can be checked against the source photo after every turn.
+
+<table>
+<tr>
+<td width="42%"><img src="assets/edival10_example.jpg" alt="Chain 352: two giraffes stepping out of a barn door; the baby giraffe is outlined as the anchor"></td>
+<td>
+
+**Chain 352.** Ten instructions, each applied to the previous result. Dashed box: the anchor (the baby giraffe), which no instruction edits or mentions.
+
+1. Paint the wooden door on the left side blue.
+2. Make the height measurement sign on the upper left look like brushed metal.
+3. Change the color of the height measurement sign on the upper left to green.
+4. Hang a black lantern on the gray metal wall at the upper right.
+5. Add a small cork notice board on the gray metal wall at the right, a little below the top.
+6. Add a round wall clock on the gray metal wall at the middle right.
+7. Make the door on the left side look like it is made of steel.
+8. Replace the sign on the upper left wall with a framed poster.
+9. Mount a red fire extinguisher on the lower part of the gray metal wall on the right.
+10. Add a small brass padlock on the lower part of the door on the left side.
+
+</td>
+</tr>
+</table>
+
+Each chain is scored on three aspects:
+
+- **Quality.** A judge rates the final image's quality, and |ΔHPS| measures how much the HPSv3 score changes from
+  turn 1 to turn 10.
+- **Preservation.** A judge checks that what no edit touched is unchanged. DINOv2 distance on the anchor objects and
+  LPIPS on the background outside all edited regions compare against the source photo.
+- **Editing.** A judge checks that the requested edits were carried out in the final image.
+
+All judges are Gemma-4-31B with KRIS-Bench prompts and score from 1 to 5. Every method edits at 1024×1024 and sees
+only the previous turn's image and the current instruction.
+
+### Results after ten edits
+
+Table 1 of the paper. Bold marks the best result per model family (FLUX.2, FIBO), and underline the second best
+within FLUX.2.
 
 | Backbone | Method | Quality KRIS ↑ | \|ΔHPS\| ↓ | Preservation KRIS ↑ | Anchor DINO ↓ | Background LPIPS ↓ | Editing KRIS ↑ |
 |---|---|---|---|---|---|---|---|
-| FLUX.2-klein-9B | Base model | 2.74 | 0.78 | 3.03 | .314 | .351 | 3.30 |
-| FLUX.2-klein-9B | **ACEdit** | **3.35** | **0.23** | **3.97** | **.163** | **.217** | **3.41** |
-| FIBO-2.0-edit-turbo | Base model | 3.46 | 0.26 | 4.17 | .189 | .301 | **4.18** |
-| FIBO-2.0-edit-turbo | **ACEdit** | **3.47** | **0.01** | **4.72** | **.119** | **.192** | 4.16 |
+| FLUX.2-klein-base-9B | Base model | 1.42 | 3.17 | 1.08 | .660 | .531 | 3.10 |
+| FLUX.2-klein-base-9B | MT-OPSD | 1.95 | 2.54 | 1.29 | .505 | .455 | 3.16 |
+| FLUX.2-klein-base-9B, TailSteer's sampler | Base model | 2.00 | 1.91 | 1.37 | .484 | .453 | 3.23 |
+| FLUX.2-klein-base-9B, TailSteer's sampler | TailSteer | 2.98 | 0.81 | 3.31 | .267 | .309 | 3.29 |
+| VINCIE-7B | VINCIE | 2.08 | 2.17 | 2.88 | .366 | .373 | 2.98 |
+| FLUX.2-klein-9B | Base model | 2.73 | 0.78 | 3.03 | .314 | .351 | 3.31 |
+| FLUX.2-klein-9B | + Emu Edit | 2.85 | **0.15** | 3.52 | .177 | .232 | 3.24 |
+| FLUX.2-klein-9B | + VAE-LFA | 2.75 | 0.85 | 3.00 | .293 | .314 | 3.22 |
+| FLUX.2-klein-9B | + FreqEdit | 2.83 | 0.82 | 3.18 | .283 | .331 | <ins>3.39</ins> |
+| FLUX.2-klein-9B | + Déjà-VAE | <ins>3.13</ins> | 0.33 | <ins>3.62</ins> | <ins>.166</ins> | <ins>.226</ins> | 3.29 |
+| FLUX.2-klein-9B | **ACEdit (ours)** | **3.35** | <ins>0.23</ins> | **3.96** | **.162** | **.217** | **3.41** |
+| FIBO-2.0-edit-turbo | Base model | **3.46** | 0.25 | 4.17 | .188 | .301 | **4.18** |
+| FIBO-2.0-edit-turbo | **ACEdit (ours)** | **3.46** | **0.01** | **4.71** | **.118** | **.192** | 4.16 |
 
-The [EdiVal-10 dataset card](https://huggingface.co/datasets/ACEdit/EdiVal-10) has the full leaderboard, including
-MT-OPSD, VINCIE, Emu Edit, VAE-LFA and FreqEdit.
+To add a method to the leaderboard, run [the evaluation script](#evaluating-on-edival10) and open an issue or a pull
+request with its summary.
 
 ## Installation
 
