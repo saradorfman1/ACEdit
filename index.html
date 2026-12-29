@@ -89,7 +89,7 @@
         Image editing models produce impressive results for individual edits, but their quality often
         deteriorates over multiple editing turns. Each editing turn introduces small distribution shifts that
         accumulate over successive edits, creating a gap between the input distributions encountered during
-        the editor&rsquo;s original training and multi-turn inference. We introduce a training scheme that makes
+        the editor&rsquo;s original training and multi-turn inference. We introduce ACEdit, a training scheme that makes
         multi-turn image editing stable under this accumulating distribution shift.
       </p>
       <p>
@@ -100,7 +100,7 @@
         editor to provide a reliable training signal when the model operates on its own previous outputs.
       </p>
       <p>
-        We introduce an asymmetric conditioning scheme: while the student performs edits sequentially on its
+        Its core is an asymmetric conditioning scheme: while the student performs edits sequentially on its
         own outputs, the teacher remains anchored to the original clean image and receives a compound editing
         instruction. Experiments show substantially reduced degradation over long multi-turn sequences while
         maintaining editing quality and instruction adherence.
@@ -182,7 +182,7 @@
   <div class="stats">
     <div class="card stat"><span class="stat-v">FLUX.2 Klein 9B</span><span class="stat-k">4-step distilled student</span></div>
     <div class="card stat"><span class="stat-v">0.3%</span><span class="stat-k">parameters trained (LoRA r=16)</span></div>
-    <div class="card stat"><span class="stat-v">4.4 h</span><span class="stat-k">training on one B200 GPU</span></div>
+    <div class="card stat"><span class="stat-v">~15 h</span><span class="stat-k">training on one B200 GPU</span></div>
   </div>
 
   <!-- ============================== Results ============================== -->
@@ -190,8 +190,9 @@
     <div class="card-head"><h2>Results</h2></div>
     <p class="prose">
       FLUX.2 Klein before and after our fine-tuning, with the same instructions and seed. Each displayed
-      instruction is followed by no-op instructions (&ldquo;keep the image as is&rdquo;), and the images show the
-      results after those no-ops.
+      instruction is followed by filler turns, and the images show the results after them. The filler turns are
+      no-op instructions (&ldquo;keep the image as is&rdquo;) or, in the last two examples, small objects that are
+      added and then removed (&ldquo;Add a tiny blue bead&rdquo;, &ldquo;Remove the tiny blue bead&rdquo;).
     </p>
     <div class="carousel" data-scenes="cat,picnic,oasis,collage,elephant,telescope,horse">
       <div class="carousel-track"></div>
@@ -228,7 +229,7 @@
         </tbody>
       </table>
     </div>
-    <p class="caption">Bold marks the better model of each pair. The dataset card lists the full leaderboard, including MT-OPSD, VINCIE and training-free baselines.</p>
+    <p class="caption">Anchor DINO is averaged over the 147 chains with a usable anchor. Bold marks the better model of each pair. The dataset card lists the full leaderboard, including MT-OPSD, VINCIE and training-free baselines.</p>
   </section>
 
   <!-- ============================== BibTeX ============================== -->
