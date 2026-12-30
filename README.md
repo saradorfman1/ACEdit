@@ -48,22 +48,11 @@ a chain of ten cumulative local edits. The edits span eight types, mostly adding
 the material of objects. Each chain also reserves one or two *anchor* objects that no instruction edits or mentions,
 so preservation can be checked against the source photo after every turn.
 
-![EdiVal-10 chain 349 over all ten edits: FLUX.2 Klein 9B (top) and ACEdit (bottom), with the anchors outlined](assets/edival10_example.jpg)
+![EdiVal-10 chain 352: the input, FLUX.2 Klein 9B after ten edits, and ACEdit after ten edits, with the anchor outlined](assets/edival10_example.jpg)
 
-*Chain 349, all ten edits, before (top) and after (bottom) ACEdit fine-tuning, with the same seed. The dashed boxes
-mark the anchors, the curtain and the wall mural, which no instruction edits or mentions: they should look the same in every turn.
-The instructions, each applied to the previous result:*
-
-1. Change the wooden round side table to a marble one.
-2. Add a small round wall clock on the wood paneling to the left of the pendant lamp.
-3. Make the black metal pendant lamp orange.
-4. Add a small framed picture on the wood paneling below the hanging pendant lamp.
-5. Add a pair of slippers on the floor between the two beds.
-6. Replace the orange pendant lamp with a round paper lantern.
-7. Replace the nightstand between the two beds with a small bookshelf.
-8. Remove the round ceiling light in the top right corner.
-9. Replace the marble side table with a small ottoman.
-10. Change the headboard behind the bed on the left to green.
+*Chain 352, before and after ten edits to the doors, sign and walls, by FLUX.2 Klein with and without ACEdit
+fine-tuning (same seed). The dashed box marks the anchor, the baby giraffe, which no instruction edits or mentions:
+it should stay unchanged.*
 
 Each chain is scored on three aspects:
 
