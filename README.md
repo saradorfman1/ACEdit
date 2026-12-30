@@ -48,22 +48,22 @@ a chain of ten cumulative local edits. The edits span eight types, mostly adding
 the material of objects. Each chain also reserves one or two *anchor* objects that no instruction edits or mentions,
 so preservation can be checked against the source photo after every turn.
 
-![EdiVal-10 chain 352 over all ten edits: FLUX.2 Klein 9B (top) and ACEdit (bottom), with the anchor outlined](assets/edival10_example.jpg)
+![EdiVal-10 chain 349 over all ten edits: FLUX.2 Klein 9B (top) and ACEdit (bottom), with the anchors outlined](assets/edival10_example.jpg)
 
-*Chain 352, all ten edits, before (top) and after (bottom) ACEdit fine-tuning, with the same seed. The dashed box
-marks the anchor, the baby giraffe, which no instruction edits or mentions: it should look the same in every turn.
+*Chain 349, all ten edits, before (top) and after (bottom) ACEdit fine-tuning, with the same seed. The dashed boxes
+mark the anchors, the curtain and the wall mural, which no instruction edits or mentions: they should look the same in every turn.
 The instructions, each applied to the previous result:*
 
-1. Paint the wooden door on the left side blue.
-2. Make the height measurement sign on the upper left look like brushed metal.
-3. Change the color of the height measurement sign on the upper left to green.
-4. Hang a black lantern on the gray metal wall at the upper right.
-5. Add a small cork notice board on the gray metal wall at the right, a little below the top.
-6. Add a round wall clock on the gray metal wall at the middle right.
-7. Make the door on the left side look like it is made of steel.
-8. Replace the sign on the upper left wall with a framed poster.
-9. Mount a red fire extinguisher on the lower part of the gray metal wall on the right.
-10. Add a small brass padlock on the lower part of the door on the left side.
+1. Change the wooden round side table to a marble one.
+2. Add a small round wall clock on the wood paneling to the left of the pendant lamp.
+3. Make the black metal pendant lamp orange.
+4. Add a small framed picture on the wood paneling below the hanging pendant lamp.
+5. Add a pair of slippers on the floor between the two beds.
+6. Replace the orange pendant lamp with a round paper lantern.
+7. Replace the nightstand between the two beds with a small bookshelf.
+8. Remove the round ceiling light in the top right corner.
+9. Replace the marble side table with a small ottoman.
+10. Change the headboard behind the bed on the left to green.
 
 Each chain is scored on three aspects:
 
