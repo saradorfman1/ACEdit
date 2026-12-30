@@ -648,49 +648,49 @@ window.SEQUENCES = {
    }
   ]
  },
- "giraffe": {
-  "title": "Giraffes (EdiVal-10 chain 352)",
+ "hotel": {
+  "title": "Hotel room (EdiVal-10 chain 349)",
   "turns": 10,
   "instructions": [
    {
     "kind": "edit",
-    "text": "Paint the wooden door on the left side blue"
+    "text": "Change the wooden round side table to a marble one"
    },
    {
     "kind": "edit",
-    "text": "Make the height measurement sign on the upper left look like brushed metal"
+    "text": "Add a small round wall clock on the wood paneling to the left of the pendant lamp"
    },
    {
     "kind": "edit",
-    "text": "Change the color of the height measurement sign on the upper left to green"
+    "text": "Make the black metal pendant lamp orange"
    },
    {
     "kind": "edit",
-    "text": "Hang a black lantern on the gray metal wall at the upper right"
+    "text": "Add a small framed picture on the wood paneling below the hanging pendant lamp"
    },
    {
     "kind": "edit",
-    "text": "Add a small cork notice board on the gray metal wall at the right, a little below the top"
+    "text": "Add a pair of slippers on the floor between the two beds"
    },
    {
     "kind": "edit",
-    "text": "Add a round wall clock on the gray metal wall at the middle right"
+    "text": "Replace the orange pendant lamp with a round paper lantern"
    },
    {
     "kind": "edit",
-    "text": "Make the door on the left side look like it is made of steel"
+    "text": "Replace the nightstand between the two beds with a small bookshelf"
    },
    {
     "kind": "edit",
-    "text": "Replace the sign on the upper left wall with a framed poster"
+    "text": "Remove the round ceiling light in the top right corner"
    },
    {
     "kind": "edit",
-    "text": "Mount a red fire extinguisher on the lower part of the gray metal wall on the right"
+    "text": "Replace the marble side table with a small ottoman"
    },
    {
     "kind": "edit",
-    "text": "Add a small brass padlock on the lower part of the door on the left side"
+    "text": "Change the headboard behind the bed on the left to green"
    }
   ]
  }
