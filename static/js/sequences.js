@@ -647,51 +647,5 @@ window.SEQUENCES = {
     "text": "Add a duck in the river"
    }
   ]
- },
- "hotel": {
-  "title": "Hotel room (EdiVal-10 chain 349)",
-  "turns": 10,
-  "instructions": [
-   {
-    "kind": "edit",
-    "text": "Change the wooden round side table to a marble one"
-   },
-   {
-    "kind": "edit",
-    "text": "Add a small round wall clock on the wood paneling to the left of the pendant lamp"
-   },
-   {
-    "kind": "edit",
-    "text": "Make the black metal pendant lamp orange"
-   },
-   {
-    "kind": "edit",
-    "text": "Add a small framed picture on the wood paneling below the hanging pendant lamp"
-   },
-   {
-    "kind": "edit",
-    "text": "Add a pair of slippers on the floor between the two beds"
-   },
-   {
-    "kind": "edit",
-    "text": "Replace the orange pendant lamp with a round paper lantern"
-   },
-   {
-    "kind": "edit",
-    "text": "Replace the nightstand between the two beds with a small bookshelf"
-   },
-   {
-    "kind": "edit",
-    "text": "Remove the round ceiling light in the top right corner"
-   },
-   {
-    "kind": "edit",
-    "text": "Replace the marble side table with a small ottoman"
-   },
-   {
-    "kind": "edit",
-    "text": "Change the headboard behind the bed on the left to green"
-   }
-  ]
  }
 };

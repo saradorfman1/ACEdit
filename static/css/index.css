@@ -411,7 +411,8 @@ table.results { width: 100%; border-collapse: collapse; font-size: 14.5px; font-
 
 /* ---------------------------- EdiVal-10 ---------------------------- */
 
-.ed-viewer { margin-top: 24px; }
+.ed-example { margin-top: 24px; }
+.ed-example img { height: auto; }
 .ed-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 28px; }
 .ed-metrics p { margin: 0; font-size: 14.5px; line-height: 1.6; }
 .ed-judge { margin-top: 12px; }
