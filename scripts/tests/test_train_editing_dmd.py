@@ -1369,13 +1369,6 @@ def test_full_flow_forwards_the_rollout_ablation_flags():
             assert result["raised"] is None, result["raised"]
             (_, kwargs), = result["run_training_calls"]
             assert {k: kwargs[k] for k in expected} == expected, extra
-            for flags in (["--vae-roundtrip"], ["--score-history", "prev"], ["--student-refs", "anchor"]):
-                args = m.parse_args(["--manifest", "x", "--output-dir", "y", "--num-iterations", "3", *flags])
-                try:
-                    m.refuse_rollout_ablations(args, "trainer")
-                except ValueError:
-                    continue
-                raise AssertionError(f"accepted {flags}")
 
 
 def test_full_flow_num_iterations_zero_skips_final_checkpoint_explicitly():

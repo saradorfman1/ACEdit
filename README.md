@@ -50,8 +50,8 @@ hf download ACEdit/ACEdit flux2-klein-9b/generator_update_0340.pt fibo-2.0-edit-
     --local-dir .
 ```
 
-These are student LoRAs for FLUX.2 [klein] 9B and FIBO 2.0. The Hugging Face repository also holds the full training
-checkpoints and the checkpoint of every other row in the paper; its model card lists them.
+These are student LoRAs for FLUX.2 [klein] 9B and FIBO 2.0. The Hugging Face repository also holds their full training
+checkpoints (for resuming); its model card lists what it holds.
 
 The training and validation images are `acedit_images.zip` on the
 [GitHub release](https://github.com/saradorfman1/ACEdit/releases/tag/v0.1). Unzip it where the manifests look for them:
@@ -126,7 +126,7 @@ python scripts/train_editing_dmd.py --model-family fibo \
     --validation-manifest manifests/val/fibo2_val_20edit_qwen35_9b.jsonl --validation-num-edits 20
 ```
 
-The base recipe, ablations, training-length and training-data runs, and a map of the code are in
+The base recipe, training-length and training-data runs, and a map of the code are in
 [`docs/paper_experiments.md`](docs/paper_experiments.md).
 
 ## Citation

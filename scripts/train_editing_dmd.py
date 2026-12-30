@@ -998,17 +998,6 @@ def make_validation_callback(
     return on_iteration_end
 
 
-def refuse_rollout_ablations(args: argparse.Namespace, trainer: str) -> None:
-    """For trainers with their own training loop (ablations/anchor_conditioning, ablations/local_score_conditioning):
-    the rollout ablation flags are implemented by this script's loop only, so refuse them rather than record them in
-    config.json and silently train without them."""
-    given = [flag for flag, on in (("--vae-roundtrip", getattr(args, "vae_roundtrip", False)),
-                                   ("--score-history", getattr(args, "score_history", "i0") != "i0"),
-                                   ("--student-refs", getattr(args, "student_refs", "prev") != "prev")) if on]
-    if given:
-        raise ValueError(f"{trainer} does not implement {', '.join(given)}; use scripts/train_editing_dmd.py")
-
-
 def validation_rollout_fn(args: argparse.Namespace):
     """The inference rollout validation uses: the default one, or (--student-refs anchor) the same
     multi-reference conditioning the generator is trained with (editing_dmd.multiref)."""

@@ -1,8 +1,8 @@
 # Reproducing the paper's other experiments
 
 The [README](../README.md) covers the two paper models. This page covers everything else: the base recipe the
-paper models extend, the ablations, training length and training data experiments, extra tools, and how the code
-is organised.
+paper models extend, the training length and training data experiments, extra tools, and how the code is
+organised.
 
 ## Base recipe (without STAC)
 
@@ -39,23 +39,7 @@ For rewritten net-state score prompts, use `manifests/train/real_train_v1_train_
 with `--score-prompt-mode aggregated`. See [aggregated-prompt training](aggregated_prompt_training.md) for the
 schema and command. The generator still executes the original local edits.
 
-## Ablations, training length and training data
-
-**Ablations** (supplement, "Ablations"). Each arm is the FLUX.2 command in the [README](../README.md#training-the-paper-models) with `--num-iterations 505` (100
-generator updates) and `--save-generator-updates 100 --validation-generator-updates 100` in place of the u340/u500
-milestones, plus one flag. Hugging Face `ACEdit/ACEdit` holds each arm's u100 checkpoint:
-
-| Arm | Flag | Checkpoints (`ablations/...`) | Evaluate with |
-|---|---|---|---|
-| ACEdit at u100 (the control) | none | `acedit` | `run_edival10.py` |
-| Teacher sees previous image | `--score-history prev` | `teacher_previous_image` | `run_edival10.py` |
-| Student sees source image | `--student-refs anchor` | `student_source_image` | `run_edival10.py --student-refs anchor` |
-| VAE pass between turns (training) | `--vae-roundtrip` | `vae_pass_in_training` | `run_edival10.py`, with and without `--vae-roundtrip` |
-
-The two reference arms ([`editing_dmd/multiref.py`](../editing_dmd/multiref.py)) give the model both images, with a
-prompt that says which is which. `scripts/probe_multiref_speed.py` measures time and peak memory per update for the
-recipe and the reference arms. The checkpoints under `ablations/no_auxiliary_editor/` (the appendix figure on
-training without the auxiliary editor) are provided for inference; their training variants are not part of this code.
+## Training length and training data
 
 **Training length** (supplement, "Training length"). Each paper run was continued in two resumes of the same command
 plus `--resume-from <checkpoint>`, each into a new `--output-dir` with new milestones (a resume may change
@@ -84,7 +68,6 @@ training command and the checkpoints (`data_scale/...`) are in [`docs/training_d
 ```
 editing_dmd/        the method: rollouts, DMD and fake-score losses, STAC, the FLUX.2 and FIBO editors, training loop
 scripts/            training, inference, evaluation and data-building entry points; tests in scripts/tests/
-ablations/          code for the ablation arms
 edival10/           the EdiVal-10 benchmark and its evaluation script
 manifests/          training and validation chains (images come from the GitHub release)
 configs/            the saved config of the base-recipe run
@@ -102,5 +85,4 @@ Internally the project was called *Editing-DMD*, so the code uses these names:
 | compound instruction | cumulative score prompt (`--score-prompt-mode cumulative`, the default) |
 
 [`EDITING_DMD_DESIGN.md`](../EDITING_DMD_DESIGN.md) describes the design and implementation in detail. The tests run
-with `pytest scripts/tests`, and each ablation folder's tests with their own `pytest` call (for example
-`pytest ablations/anchor_conditioning`), since the folders share module names.
+with `pytest scripts/tests`.

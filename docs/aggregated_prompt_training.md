@@ -72,10 +72,6 @@ concatenation and no-op/cycle behavior, even on a manifest containing aggregates
 Explicit aggregates override no-op/cycle history resolution in aggregated mode.
 Validation and inference continue to execute local instructions sequentially;
 they do not use the score models or aggregate prompts.
-The separate local-score-conditioning ablation rejects aggregated mode because
-it deliberately uses the previous image and local instruction for its scores.
-The anchor-conditioning ablation also rejects this mode until its separate
-rollout and loss implementations support explicit aggregates.
 
 Run the CPU integration tests:
 
