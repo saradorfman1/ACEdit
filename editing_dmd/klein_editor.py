@@ -462,9 +462,8 @@ def run_multi_edit_rollout(
     Edit 1 is conditioned on `initial_image` (a real image, VAE-encoded once).
     By default (`vae_roundtrip=False`), edit e>1 is conditioned on edit
     (e-1)'s raw output state directly -- no VAE roundtrip between edits,
-    matching section 6. Passing `vae_roundtrip=True` is an explicit ablation
-    of that design choice (training uses it only under `--vae-roundtrip`,
-    the same hand-off in `self_forcing_rollout`): edit e>1 is instead
+    matching section 6. Passing `vae_roundtrip=True` (an inference-only
+    option; training always hands off latents): edit e>1 is instead
     conditioned on edit (e-1)'s DECODED image, run back through the same
     real-image reference path edit 1 uses (`prepare_image_latents` via
     `reference_image=`), so every edit after the first pays a lossy VAE

@@ -177,9 +177,6 @@ def run_training_step(
     real_guidance_scale: float = 1.0,
     aggregated_instructions: list[str] | None = None,
     generator_aggregated_instructions: list[str] | None = None,
-    vae_roundtrip: bool = False,
-    score_history: str = "i0",
-    student_refs: str = "prev",
 ) -> TrainingStepResult:
     """One training iteration: an optional generator DMD update, followed by
     a fake-score update, each through its own fresh Self-Forcing rollout
@@ -274,8 +271,6 @@ def run_training_step(
             num_inference_steps=num_inference_steps, generator=generator, entry_type=dmd_entry_type,
             real_guidance_scale=real_guidance_scale,
             aggregated_instructions=dmd_aggregated,
-            vae_roundtrip=vae_roundtrip,
-            score_history=score_history, student_refs=student_refs,
         )
         dmd_result.loss.backward()
         generator_grad_norm = _clip_and_measure_grad_norm(generator_optimizer, generator_max_grad_norm)
@@ -286,8 +281,6 @@ def run_training_step(
         generator_pipe, fake_score_pipe, initial_image, instructions,
         num_inference_steps=num_inference_steps, generator=generator, entry_type=sample_type,
         aggregated_instructions=aggregated_instructions,
-        vae_roundtrip=vae_roundtrip,
-        score_history=score_history, student_refs=student_refs,
     )
     fake_score_result.loss.backward()
     fake_score_grad_norm = _clip_and_measure_grad_norm(fake_score_optimizer, fake_score_max_grad_norm)

@@ -59,7 +59,6 @@ import torch
 import torch.nn.functional as F
 
 from editing_dmd.stac_conditioning import fake_score_stac_kwargs
-from editing_dmd.multiref import score_I0_state, score_refs_kwargs
 from editing_dmd.score_wrapper import run_score_step
 from editing_dmd.self_forcing_rollout import SelfForcingRolloutResult, run_self_forcing_rollout
 
@@ -135,9 +134,6 @@ def compute_fake_score_loss(
     generator: torch.Generator | None = None,
     entry_type: str | None = None,
     aggregated_instructions: list[str] | None = None,
-    vae_roundtrip: bool = False,
-    score_history: str = "i0",
-    student_refs: str = "prev",
 ) -> FakeScoreLossResult:
     """Compute the fake-score training loss (EDITING_DMD_DESIGN.md section 10)
     for one Self-Forcing rollout.
@@ -168,13 +164,9 @@ def compute_fake_score_loss(
             exit_step_idx=exit_step_idx,
             entry_type=entry_type,
             aggregated_instructions=aggregated_instructions,
-            vae_roundtrip=vae_roundtrip,
-            student_refs=student_refs,
         )
 
     num_train_timesteps = fake_score_pipe.scheduler.config.num_train_timesteps
-    # score_history="prev": [I_0, I_(e-1)] + labelled prompt from edit 2 on, the references the DMD loss gives both scores
-    I_0_state = score_I0_state(score_history, vae_roundtrip, fake_score_pipe, initial_image)
 
     edit_losses: list[FakeScoreEditLoss] = []
     for entry in rollout.entries:
@@ -195,7 +187,6 @@ def compute_fake_score_loss(
             entry.history,  # h_e -- this edit's cumulative instruction history
             generator=generator,
             **fake_score_stac_kwargs(fake_score_pipe, entry),
-            **score_refs_kwargs(score_history, I_0_state, rollout.entries, entry),
         )
 
         v_target = eps - I_e_t

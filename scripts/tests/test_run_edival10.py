@@ -68,10 +68,6 @@ def test_finished_run_needs_no_gpu_or_model(tmp_path):
 
 
 def test_argument_rules(tmp_path):
-    with pytest.raises(SystemExit, match="FLUX.2 ablation"):
-        r.main(["--model", "fibo", "--student-refs", "anchor", "--pred-dir", str(tmp_path)])
-    with pytest.raises(SystemExit, match="no --vae-roundtrip variant"):
-        r.main(["--model", "flux2", "--student-refs", "anchor", "--vae-roundtrip", "--pred-dir", str(tmp_path)])
     with pytest.raises(SystemExit, match="source photos missing"):
         r.main(["--model", "flux2", "--pred-dir", str(tmp_path), "--images", str(tmp_path / "none"), "--chains", "003"])
     (tmp_path / "img").mkdir()

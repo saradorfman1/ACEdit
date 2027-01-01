@@ -97,7 +97,6 @@ import torch.nn.functional as F
 
 from editing_dmd.fake_score_loss import _sample_tau_prime, _sigma_from_tau
 from editing_dmd.stac_conditioning import fake_score_stac_kwargs
-from editing_dmd.multiref import score_I0_state, score_refs_kwargs
 from editing_dmd.score_wrapper import run_score_step
 from editing_dmd.self_forcing_rollout import SelfForcingRolloutResult, run_self_forcing_rollout
 
@@ -145,9 +144,6 @@ def compute_dmd_loss(
     entry_type: str | None = None,
     real_guidance_scale: float = 1.0,
     aggregated_instructions: list[str] | None = None,
-    vae_roundtrip: bool = False,
-    score_history: str = "i0",
-    student_refs: str = "prev",
 ) -> DMDLossResult:
     """Compute the generator DMD surrogate loss (EDITING_DMD_DESIGN.md
     section 9) for one Self-Forcing rollout.
@@ -185,14 +181,9 @@ def compute_dmd_loss(
         exit_step_idx=exit_step_idx,
         entry_type=entry_type,
         aggregated_instructions=aggregated_instructions,
-        vae_roundtrip=vae_roundtrip,
-        student_refs=student_refs,
     )
 
     num_train_timesteps = fake_score_pipe.scheduler.config.num_train_timesteps
-    # score_history="prev" (editing_dmd.multiref): from edit 2 on both scores see [I_0, I_(e-1)] with the labelled
-    # prompt; "i0" (default) is the unchanged run_score_step(I_0, h_e) call.
-    I_0_state = score_I0_state(score_history, vae_roundtrip, fake_score_pipe, initial_image)
 
     edit_losses: list[DMDEditLoss] = []
     for entry in result.entries:
@@ -205,14 +196,13 @@ def compute_dmd_loss(
             eps_noise = torch.randn(I_e_t.shape, dtype=I_e_t.dtype, device=I_e_t.device, generator=generator)
             x_tau = (1 - sigma) * I_e_t + sigma * eps_noise
 
-            refs = score_refs_kwargs(score_history, I_0_state, result.entries, entry)
             fake_out = run_score_step(
                 fake_score_pipe, x_tau, tau, entry.spatial_shape, initial_image, entry.history,
-                generator=generator, **fake_score_stac_kwargs(fake_score_pipe, entry), **refs,
+                generator=generator, **fake_score_stac_kwargs(fake_score_pipe, entry),
             )
             real_out = run_score_step(
                 real_score_pipe, x_tau, tau, entry.spatial_shape, initial_image, entry.history,
-                generator=generator, guidance_scale=real_guidance_scale, **refs,
+                generator=generator, guidance_scale=real_guidance_scale,
             )
 
             pred_fake_x0 = fake_out.x0_pred
