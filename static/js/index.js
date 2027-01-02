@@ -286,7 +286,7 @@
         inner.insertAdjacentHTML("beforeend",
           '<div class="rg-arc-wrap" aria-hidden="true">' +
           '<svg class="rg-arc" viewBox="0 0 100 20" preserveAspectRatio="none">' +
-          '<path d="M0,20 C18,1 82,1 100,20" vector-effect="non-scaling-stroke"/></svg>' +
+          '<path d="M3,20 C4.93,3.6 58.08,-0.7 92.35,15.19" vector-effect="non-scaling-stroke"/><path class="rg-arc-end" d="M89.1,13.77 C90.2,14.22 91.28,14.7 92.35,15.19" vector-effect="non-scaling-stroke"/></svg>' +
           '<span class="rg-arrow"></span></div>');
         instr.append(inner);
       } else {
@@ -370,5 +370,15 @@
     document.querySelectorAll(".drift-strip").forEach(buildDriftStrip);
 
     document.querySelectorAll(".carousel").forEach(buildCarousel);
+
+    document.querySelectorAll(".copy-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const text = document.getElementById(btn.dataset.copy).textContent;
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = "Copied";
+          setTimeout(() => { btn.textContent = "Copy"; }, 1500);
+        });
+      });
+    });
   });
 })();
