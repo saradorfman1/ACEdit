@@ -96,7 +96,6 @@ import torch
 from editing_dmd.stac_conditioning import append_stac_tokens, append_stac_tokens_fibo
 from editing_dmd import fibo_editor
 from editing_dmd.klein_editor import _derive_klein_dimensions, _unpack_spatial, klein_transformer_step
-from editing_dmd.multiref import references_to_tokens
 
 
 def cumulative_instruction_prompt(h_e: list[str]) -> str:
@@ -143,8 +142,6 @@ def _prepare_score_inputs(
     *,
     generator: torch.Generator | None = None,
     encode_negative_prompt: bool = False,
-    references: list | None = None,
-    prompt: str | None = None,
 ) -> _ScoreSetup:
     """Shared no-grad setup for one score-model call: cumulative-instruction
     text encoding, `I_0` reference-token construction (always the original
@@ -162,16 +159,13 @@ def _prepare_score_inputs(
     """
     device = pipe._execution_device
 
-    cumulative_prompt = prompt if prompt is not None else cumulative_instruction_prompt(h_e)
+    cumulative_prompt = cumulative_instruction_prompt(h_e)
     prompt_embeds, text_ids = pipe.encode_prompt(prompt=cumulative_prompt, device=device)
 
-    if references is not None:  # --score-history prev (editing_dmd.multiref): an explicit list of reference states
-        ref_tokens, ref_ids = references_to_tokens(pipe, references)
-    else:
-        _, _, processed = _derive_klein_dimensions(pipe, I_0)
-        ref_tokens, ref_ids = pipe.prepare_image_latents(
-            images=[processed], batch_size=1, generator=generator, device=device, dtype=pipe.vae.dtype,
-        )
+    _, _, processed = _derive_klein_dimensions(pipe, I_0)
+    ref_tokens, ref_ids = pipe.prepare_image_latents(
+        images=[processed], batch_size=1, generator=generator, device=device, dtype=pipe.vae.dtype,
+    )
 
     spatial = _unpack_spatial(x_tau, spatial_shape)
     latent_ids = pipe._prepare_latent_ids(spatial).to(device)
@@ -219,19 +213,11 @@ def run_score_step(
     generator: torch.Generator | None = None,
     guidance_scale: float = 1.0,
     stac: dict | None = None,
-    references: list | None = None,
-    prompt: str | None = None,
 ) -> ScoreOutput:
     """One real- or fake-score forward pass (EDITING_DMD_DESIGN.md section 7:
     `score(x | I_0, h_e, tau)`). Real score and fake score are literally the
     same call -- see module docstring -- differing only in which
     `black-forest-labs/FLUX.2-klein-base-4B` pipeline instance `pipe` is.
-
-    `references` / `prompt` (both None by default = the call above) replace
-    the single `I_0` reference with a list of packed reference states and the
-    joined `h_e` with an explicit text -- `--score-history prev`
-    (`editing_dmd.multiref`); the negative CFG branch keeps the same
-    references and drops only the text, as on the default path.
 
     `guidance_scale > 1` turns on classifier-free guidance (module
     docstring): one extra forward pass with the `""` negative prompt and the
@@ -246,13 +232,10 @@ def run_score_step(
     10) -- both are future work, not implemented here.
     """
     do_cfg = guidance_scale > 1
-    if (references is not None or prompt is not None) and fibo_editor.is_fibo_pipe(pipe):
-        raise NotImplementedError("multi-reference scoring is implemented for FLUX.2 Klein only")
     if fibo_editor.is_fibo_pipe(pipe):
         return _run_fibo_score_step(pipe, x_tau, tau, I_0, h_e, guidance_scale=guidance_scale, stac=stac)
     setup = _prepare_score_inputs(
         pipe, I_0, h_e, x_tau, spatial_shape, generator=generator, encode_negative_prompt=do_cfg,
-        references=references, prompt=prompt,
     )
 
     # Fake-score STAC tokens (editing_dmd.stac_conditioning, arXiv 2610.42135): per condition (generator step, edit

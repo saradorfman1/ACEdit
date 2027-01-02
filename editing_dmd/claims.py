@@ -1,4 +1,4 @@
-"""Work-pool claims, shared by every pool under ablations/ (generation workers, scorers, judge pools).
+"""Work-pool claims, shared by worker pools (generation workers, scorers, judge pools).
 
 Any number of workers, on any partitions, can share one output tree: before a worker does a unit of work it claims
 the unit, and it skips units another live worker holds. A claim is a directory (`mkdir` is atomic, also on NFS)
@@ -28,10 +28,10 @@ A worker that deletes or overwrites files of a unit, or marks it done, checks `h
 whose claim was taken over (e.g. after its job looked dead) stops instead of mixing its files with the new holder's.
 
 Shell pools call the command line (standard library only, any python):
-    python ablations/claims.py claim DIR HOLDER     exit 0 = HOLDER now holds DIR, 1 = not
-    python ablations/claims.py holds DIR HOLDER     exit 0 = HOLDER holds DIR
-    python ablations/claims.py alive HOLDER         exit 0 = alive
-    python ablations/claims.py me                   this process's holder id
+    python editing_dmd/claims.py claim DIR HOLDER     exit 0 = HOLDER now holds DIR, 1 = not
+    python editing_dmd/claims.py holds DIR HOLDER     exit 0 = HOLDER holds DIR
+    python editing_dmd/claims.py alive HOLDER         exit 0 = alive
+    python editing_dmd/claims.py me                   this process's holder id
 """
 from __future__ import annotations
 

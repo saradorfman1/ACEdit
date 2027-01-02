@@ -36,7 +36,7 @@ imageio-ffmpeg==0.6.0
 lpips==0.1.4
 scikit-image==0.26.0
 
-# Tests: python -m pytest scripts/tests, then each ablations/<dir> in its own run (their modules share names).
+# Tests: python -m pytest scripts/tests
 pytest
 
 # Optional: the DOCCI / CommonCatalog data scripts (docs/training_data.md) also need scipy and pyarrow, and

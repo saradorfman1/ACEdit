@@ -45,9 +45,8 @@ import PIL.Image
 import torch
 
 from editing_dmd.dataset import NO_OP_INSTRUCTION, VALID_ENTRY_TYPES, validate_aggregated_instructions
-from editing_dmd.multiref import STUDENT_REFS_MODES, StudentHistory, prepare_edit_inputs_refs
 from editing_dmd.klein_editor import (
-    EditState, _decode_state_to_pil, _prepare_edit_inputs, klein_transformer_step, pixel_size_from_spatial,
+    EditState, _prepare_edit_inputs, klein_transformer_step, pixel_size_from_spatial,
 )
 
 
@@ -93,8 +92,6 @@ def run_self_forcing_edit(
     generator: torch.Generator | None = None,
     e: int = 1,
     history: list[str] | None = None,
-    references: list[EditState] | None = None,
-    prompt: str | None = None,
 ) -> EditRolloutEntry:
     """Run one edit's native 4-step trajectory with gradients enabled at
     exactly `exit_step_idx` (EDITING_DMD_DESIGN.md section 5).
@@ -132,22 +129,16 @@ def run_self_forcing_edit(
             f"{num_inference_steps}-step schedule"
         )
 
-    if references is not None:  # --student-refs anchor (editing_dmd.multiref): several references, own text
-        setup = prepare_edit_inputs_refs(
-            pipe, prompt, references, height=height, width=width,
-            num_inference_steps=num_inference_steps, generator=generator,
-        )
-    else:
-        setup = _prepare_edit_inputs(
-            pipe,
-            instruction,
-            reference_image=reference_image,
-            reference_state=reference_state,
-            height=height,
-            width=width,
-            num_inference_steps=num_inference_steps,
-            generator=generator,
-        )
+    setup = _prepare_edit_inputs(
+        pipe,
+        instruction,
+        reference_image=reference_image,
+        reference_state=reference_state,
+        height=height,
+        width=width,
+        num_inference_steps=num_inference_steps,
+        generator=generator,
+    )
 
     latents = setup.latents
     I_e_t = None
@@ -225,8 +216,6 @@ def run_self_forcing_rollout(
     exit_step_idx: int | None = None,
     entry_type: str | None = None,
     aggregated_instructions: list[str] | None = None,
-    vae_roundtrip: bool = False,
-    student_refs: str = "prev",
 ) -> SelfForcingRolloutResult:
     """Run a full E-edit Self-Forcing rollout (EDITING_DMD_DESIGN.md section
     5).
@@ -264,21 +253,6 @@ def run_self_forcing_rollout(
     Generator instructions and reference propagation are unaffected.
 
     len(instructions) must be <= 20, per the design's edit-count bound.
-
-    `vae_roundtrip=True` (an ablation of section 6, default off) hands each
-    completed edit to the next one through pixels instead of its latent:
-    `I_e` is decoded to a PIL image exactly as inference does
-    (`klein_editor._decode_state_to_pil`, uint8 via the pipeline's image
-    processor) and edit e+1 re-encodes it through the real-image reference
-    path edit 1 uses -- the same handoff as `klein_editor.
-    run_multi_edit_rollout(vae_roundtrip=True)`, i.e. the eval "roundtrip"
-    cells. No gradient crosses turns either way; `I_e_t` and the score
-    conditioning (`I_0`, `h_e`) are unchanged.
-
-    `student_refs` (default "prev" = the above) = "anchor": the generator's
-    references and text come from `editing_dmd.multiref.StudentHistory` --
-    [I_0, I_(e-1)] with a prompt that labels the images. The hand-off stays
-    the latent state; `h_e` is unchanged.
     """
     if entry_type is not None and entry_type not in VALID_ENTRY_TYPES:
         raise ValueError(f"entry_type must be one of {sorted(VALID_ENTRY_TYPES)} or None, got {entry_type!r}")
@@ -286,14 +260,6 @@ def run_self_forcing_rollout(
         raise ValueError("expected 1-20 instructions per EDITING_DMD_DESIGN.md section 2")
     if aggregated_instructions is not None:
         validate_aggregated_instructions(aggregated_instructions, len(instructions), location="rollout")
-    if student_refs not in STUDENT_REFS_MODES:
-        raise ValueError(f"student_refs must be one of {STUDENT_REFS_MODES}, got {student_refs!r}")
-    if student_refs != "prev" and vae_roundtrip:
-        raise ValueError("student_refs other than 'prev' hands off latents; it does not combine with vae_roundtrip")
-    student = None
-    if student_refs != "prev":
-        with torch.no_grad():
-            student = StudentHistory(pipe, initial_image)
 
     if exit_step_idx is None:
         exit_step_idx = random.randint(0, num_inference_steps - 1)
@@ -320,27 +286,6 @@ def run_self_forcing_rollout(
         else:
             history = history + [instruction]
 
-        if student is not None:
-            refs, prompt = student.inputs(instruction)
-            entry = run_self_forcing_edit(
-                pipe,
-                instruction,
-                exit_step_idx=exit_step_idx,
-                is_final_edit=is_final_edit,
-                height=student.height,
-                width=student.width,
-                num_inference_steps=num_inference_steps,
-                generator=generator,
-                e=e,
-                history=history,
-                references=refs,
-                prompt=prompt,
-            )
-            entries.append(entry)
-            if entry.I_e is not None:
-                with torch.no_grad():
-                    student.push(entry.I_e)
-            continue
         entry = run_self_forcing_edit(
             pipe,
             instruction,
@@ -363,12 +308,7 @@ def run_self_forcing_rollout(
         # Section 5: never use I_e_t as the next edit's reference -- only the
         # detached, fully-denoised I_e. For a non-final edit this is always
         # set; for the final edit there is no next edit to feed it to.
-        if vae_roundtrip and entry.I_e is not None:
-            with torch.no_grad():
-                reference_image = _decode_state_to_pil(pipe, entry.I_e)
-            reference_state = None
-        else:
-            reference_state = entry.I_e
-            reference_image = None
+        reference_state = entry.I_e
+        reference_image = None
 
     return SelfForcingRolloutResult(exit_step_idx=exit_step_idx, entries=entries)

@@ -11,7 +11,7 @@ settings), batch size 1. Each image's seed is its DOCCI number
 
 Sharding: `--num-shards N --shard-index i` takes every N-th image starting
 at i (interleaved, so shards get an even landscape/portrait mix). Existing
-outputs are skipped, so a preempted or failed task just resubmits.
+outputs are skipped, so an interrupted or failed shard can simply be rerun.
 Per-shard records go to `<output-dir>/records/shard_XXX.jsonl`; `--merge`
 combines them into `manifests/docci/synth_images.jsonl` once all shards are
 done.

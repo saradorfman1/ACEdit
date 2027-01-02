@@ -14,9 +14,7 @@ Models (`--model`):
          by `scripts/fibo/build_vgl_chain_manifest.py`). Needs the FIBO environment (`env/requirements-fibo.txt`).
 
 `--checkpoint` is a generator checkpoint (`generator_update_NNNN.pt` from Hugging Face `ACEdit/ACEdit` or from your own
-run); without it the base model runs. Two ablation checkpoints are rolled out the way they were trained:
-`--student-refs anchor` for "student sees source image" (the generator gets [I_0, I_(e-1)] and a prompt that names them,
-`editing_dmd/multiref.py`), and `--vae-roundtrip` to decode and re-encode every turn (the VAE-pass study). Finished chains are skipped, so an interrupted run resumes;
+run); without it the base model runs. Finished chains are skipped, so an interrupted run resumes;
 `--shard i/n` splits the chains over n processes.
 
     python scripts/run_edival10.py --model flux2 --checkpoint flux2-klein-9b/generator_update_0340.pt \\
@@ -85,9 +83,6 @@ def parse_args(argv=None) -> argparse.Namespace:
     ap.add_argument("--chains", nargs="*", help="chain ids (default: all 250)")
     ap.add_argument("--shard", help="i/n: run every n-th chain starting at i")
     ap.add_argument("--seed-offset", type=int, default=0, help="added to every chain's paper seed")
-    ap.add_argument("--student-refs", choices=("prev", "anchor"), default="prev",
-                    help="flux2 only: anchor = the 'student sees source image' ablation's rollout")
-    ap.add_argument("--vae-roundtrip", action="store_true", help="decode and re-encode the image between turns")
     ap.add_argument("--lora-rank", type=int, default=16)
     ap.add_argument("--lora-alpha", type=int, default=16)
     ap.add_argument("--max-sequence-length", type=int, default=8192,
@@ -99,10 +94,6 @@ def main(argv=None) -> int:
     args = parse_args(argv)
     if args.model == "klein":
         args.model = "flux2"
-    if args.model == "fibo" and args.student_refs != "prev":
-        raise SystemExit("--student-refs anchor is a FLUX.2 ablation")
-    if args.student_refs == "anchor" and args.vae_roundtrip:
-        raise SystemExit("--student-refs anchor has no --vae-roundtrip variant")
     prompts = chain_prompts(args.model)
     seeds = json.loads((BENCH / "paper_seeds.json").read_text())[args.model]
     ids = select(list(prompts), args.chains, args.shard)
@@ -142,18 +133,12 @@ def main(argv=None) -> int:
         print(f"loaded {args.checkpoint} (step {state.get('step')})", flush=True)
         del state
     pipe.transformer.eval()
-    if args.student_refs == "anchor":
-        from editing_dmd.multiref import rollout_fn_for
-        rollout = rollout_fn_for("anchor")
-    else:
-        def rollout(*a, **kw):
-            return run_multi_edit_rollout(*a, vae_roundtrip=args.vae_roundtrip, **kw)
 
     for n, chain_id in enumerate(todo, 1):
         image = PIL.Image.open(args.images / f"{chain_id}.png").convert("RGB")
         generator = torch.Generator(device="cuda").manual_seed(seeds[chain_id] + args.seed_offset)
         with torch.no_grad():
-            results = rollout(pipe, image, prompts[chain_id], num_inference_steps=4, generator=generator,
+            results = run_multi_edit_rollout(pipe, image, prompts[chain_id], num_inference_steps=4, generator=generator,
                               decode_all=True)
         out = args.pred_dir / chain_id
         out.mkdir(parents=True, exist_ok=True)

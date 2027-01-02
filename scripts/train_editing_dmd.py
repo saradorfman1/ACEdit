@@ -207,28 +207,6 @@ def build_parser() -> argparse.ArgumentParser:
             "See EDITING_DMD_DESIGN.md section 9."
         ),
     )
-    parser.add_argument(
-        "--vae-roundtrip", action="store_true",
-        help=(
-            "Ablation of EDITING_DMD_DESIGN.md section 6 (default off): training rollouts hand each completed edit to "
-            "the next through pixels (VAE decode to a uint8 image, then re-encode as the next reference), exactly as "
-            "klein_editor.run_multi_edit_rollout(vae_roundtrip=True) does at inference. Validation is unchanged."
-        ),
-    )
-    parser.add_argument(
-        "--score-history", choices=["i0", "prev"], default="i0",
-        help=(
-            "Conditioning ablation (editing_dmd.multiref, default off): 'prev' gives the teacher AND the auxiliary "
-            "editor [I_0, I_(e-1)] from edit 2 on, with a prompt that labels the two images."
-        ),
-    )
-    parser.add_argument(
-        "--student-refs", choices=["prev", "anchor"], default="prev",
-        help=(
-            "Conditioning ablation (editing_dmd.multiref, default 'prev' = I_(e-1) only): 'anchor' = the generator "
-            "sees [I_0, I_(e-1)] with a prompt that labels the two images. Validation uses the same conditioning."
-        ),
-    )
     parser.add_argument("--data-seed", type=int, default=0)
     parser.add_argument("--rollout-seed", type=int, default=0)
     parser.add_argument("--save-every", type=int, default=None)
@@ -336,17 +314,6 @@ def validate_args(args: argparse.Namespace) -> None:
     _require("num_edits", 1 <= args.num_edits <= 20, f"must be between 1 and 20, got {args.num_edits}")
     _require("fake_stac_num_tokens", args.fake_stac_num_tokens >= 1, "must be >= 1")
     _require("fake_stac_lr_mult", math.isfinite(args.fake_stac_lr_mult) and args.fake_stac_lr_mult > 0, "must be > 0")
-    multiref = getattr(args, "score_history", "i0") != "i0" or getattr(args, "student_refs", "prev") != "prev"
-    _require("score_history", getattr(args, "score_history", "i0") == "i0" or args.score_prompt_mode == "cumulative",
-             "'prev' labels the cumulative instruction history; it was never built for aggregated or naive_concat "
-             "score prompts")
-    _require("vae_roundtrip", not getattr(args, "vae_roundtrip", False)
-             or getattr(args, "model_family", "klein") == "klein",
-             "is implemented for FLUX.2 Klein only")
-    _require("score_history/student_refs", not multiref or getattr(args, "model_family", "klein") == "klein",
-             "the multi-reference conditioning ablations are implemented for FLUX.2 Klein only")
-    _require("score_history/student_refs", not (multiref and getattr(args, "vae_roundtrip", False)),
-             "the multi-reference ablations hand off latents; they do not combine with --vae-roundtrip")
     if getattr(args, "model_family", "klein") == "fibo":
         _require("score_prompt_mode", args.score_prompt_mode == "aggregated",
                  "Fibo VGL manifests carry one JSON score prompt per edit; use --score-prompt-mode aggregated")
@@ -998,26 +965,6 @@ def make_validation_callback(
     return on_iteration_end
 
 
-def refuse_rollout_ablations(args: argparse.Namespace, trainer: str) -> None:
-    """For trainers with their own training loop (ablations/anchor_conditioning, ablations/local_score_conditioning):
-    the rollout ablation flags are implemented by this script's loop only, so refuse them rather than record them in
-    config.json and silently train without them."""
-    given = [flag for flag, on in (("--vae-roundtrip", getattr(args, "vae_roundtrip", False)),
-                                   ("--score-history", getattr(args, "score_history", "i0") != "i0"),
-                                   ("--student-refs", getattr(args, "student_refs", "prev") != "prev")) if on]
-    if given:
-        raise ValueError(f"{trainer} does not implement {', '.join(given)}; use scripts/train_editing_dmd.py")
-
-
-def validation_rollout_fn(args: argparse.Namespace):
-    """The inference rollout validation uses: the default one, or (--student-refs anchor) the same
-    multi-reference conditioning the generator is trained with (editing_dmd.multiref)."""
-    if getattr(args, "student_refs", "prev") == "prev":
-        return run_multi_edit_rollout
-    from editing_dmd.multiref import rollout_fn_for
-    return rollout_fn_for(args.student_refs)
-
-
 def run_training(
     args: argparse.Namespace,
     dataset,
@@ -1055,9 +1002,6 @@ def run_training(
         real_guidance_scale=args.real_guidance_scale,
         score_prompt_mode=args.score_prompt_mode,
         checkpoint_run_state=run_state_fn,
-        vae_roundtrip=getattr(args, "vae_roundtrip", False),
-        score_history=getattr(args, "score_history", "i0"),
-        student_refs=getattr(args, "student_refs", "prev"),
     )
 
 
@@ -1678,7 +1622,7 @@ def main(argv: list[str] | None = None, *, trainer: str = DEFAULT_TRAINER) -> No
             run_validation(
                 generator_pipe, validation_dataset, generator_updates=0, output_dir=output_dir,
                 num_inference_steps=args.num_inference_steps, wandb_run=wandb_run, wandb_module=wandb_module,
-                iteration=0, preservation_models=preservation_models, rollout_fn=validation_rollout_fn(args),
+                iteration=0, preservation_models=preservation_models,
             )
             print("generator_updates=0 baseline complete")
 
@@ -1694,13 +1638,13 @@ def main(argv: list[str] | None = None, *, trainer: str = DEFAULT_TRAINER) -> No
             finish_resume_milestone(
                 resume, args, generator_pipe, validation_dataset, output_dir,
                 validation_num_edits=validation_num_edits, wandb_run=wandb_run, wandb_module=wandb_module,
-                preservation_models=preservation_models, rollout_fn=validation_rollout_fn(args),
+                preservation_models=preservation_models,
             )
             if args.resume_check_validation:
                 run_resume_check_validation(
                     resume, generator_pipe, validation_dataset, output_dir,
                     num_inference_steps=args.num_inference_steps, wandb_run=wandb_run, wandb_module=wandb_module,
-                    preservation_models=preservation_models, rollout_fn=validation_rollout_fn(args),
+                    preservation_models=preservation_models,
                 )
 
         rollout_generator = _make_rollout_generator(args.rollout_seed)
@@ -1715,7 +1659,7 @@ def main(argv: list[str] | None = None, *, trainer: str = DEFAULT_TRAINER) -> No
             validation_callback = make_validation_callback(
                 generator_pipe, validation_dataset, args.validation_generator_updates, output_dir,
                 num_inference_steps=args.num_inference_steps, wandb_run=wandb_run, wandb_module=wandb_module,
-                preservation_models=preservation_models, rollout_fn=validation_rollout_fn(args),
+                preservation_models=preservation_models,
             )
         if resume is not None:
             restore_resume_rng(resume, rollout_generator)

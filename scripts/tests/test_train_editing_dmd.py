@@ -1352,32 +1352,6 @@ def test_full_flow_forwards_lora_optimizer_and_loop_arguments_correctly():
         assert raw["step"] == 2  # start_iteration=0 + num_iterations=3 - 1
 
 
-def test_full_flow_forwards_the_rollout_ablation_flags():
-    """--vae-roundtrip / --score-history / --student-refs reach the training loop (a dropped keyword would silently
-    train the default), and the trainers with their own loops refuse them."""
-    for extra, expected in ((["--vae-roundtrip"], {"vae_roundtrip": True, "score_history": "i0", "student_refs": "prev"}),
-                            (["--score-history", "prev", "--student-refs", "anchor"],
-                             {"vae_roundtrip": False, "score_history": "prev", "student_refs": "anchor"})):
-        with tempfile.TemporaryDirectory() as tmp:
-            tmp_path = Path(tmp)
-            manifest_path = _write_manifest(tmp_path, 4)
-            result = _run_main_with_mocks(
-                ["--manifest", str(manifest_path), "--output-dir", str(tmp_path / "out"), "--num-edits", "2",
-                 "--num-iterations", "3", *extra],
-                num_iterations=3,
-            )
-            assert result["raised"] is None, result["raised"]
-            (_, kwargs), = result["run_training_calls"]
-            assert {k: kwargs[k] for k in expected} == expected, extra
-            for flags in (["--vae-roundtrip"], ["--score-history", "prev"], ["--student-refs", "anchor"]):
-                args = m.parse_args(["--manifest", "x", "--output-dir", "y", "--num-iterations", "3", *flags])
-                try:
-                    m.refuse_rollout_ablations(args, "trainer")
-                except ValueError:
-                    continue
-                raise AssertionError(f"accepted {flags}")
-
-
 def test_full_flow_num_iterations_zero_skips_final_checkpoint_explicitly():
     with tempfile.TemporaryDirectory() as tmp:
         tmp_path = Path(tmp)
@@ -2274,34 +2248,6 @@ def test_resume_renders_a_milestone_the_interrupted_run_left_unfinished():
         result = _run_main_with_mocks(argv)
         assert result["raised"] is None, result["raised"]
         assert result["run_validation_calls"] == []
-
-
-def test_resume_validation_uses_the_arms_own_rollout():
-    """A --student-refs anchor model is validated with its own two-reference rollout, also when a resume finishes
-    its interrupted milestone and under --resume-check-validation (not the default single-reference rollout)."""
-    with tempfile.TemporaryDirectory() as tmp:
-        tmp_path = Path(tmp)
-        manifest_path = _write_manifest(tmp_path, 4)
-        val_dir = tmp_path / "val"
-        val_dir.mkdir()
-        validation_manifest = _write_manifest_with_types(val_dir, ["no-op"], num_edits=2)
-        run_dir = tmp_path / "run"
-        checkpoint_path = run_dir / "checkpoints" / "generator_update_0003.pt"
-        argv = _resume_argv(
-            manifest_path, run_dir, checkpoint_path, "--student-refs", "anchor", "--resume-check-validation",
-            "--validation-manifest", str(validation_manifest), "--validation-generator-updates", "3", "6",
-        )
-        _write_resume_checkpoint(checkpoint_path, step=5, lora_fill=0.25, run_state=_run_state_for(argv))
-        example_dir = run_dir / "validation" / "generator_update_0003" / "example_01"
-        example_dir.mkdir(parents=True)
-        (example_dir / "edit_01.png").write_bytes(b"partial")
-
-        result = _run_main_with_mocks(argv)
-        assert result["raised"] is None, result["raised"]
-        calls = result["run_validation_calls"]
-        assert len(calls) == 2, calls  # the unfinished milestone + the resume check
-        for _, kwargs in calls:
-            assert kwargs["rollout_fn"].__qualname__.startswith("rollout_fn_for"), kwargs["rollout_fn"]
 
 
 def test_resume_check_validation_is_opt_in_and_writes_aside():

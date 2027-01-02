@@ -39,7 +39,7 @@ example and edit index, no more, no fewer. A killed job resumes:
     after its rows are dropped;
   * a torn last line of the jsonl (a job killed mid-append), or a last row missing its
     newline, is repaired; an unreadable line anywhere else stops the job, for a person.
-One job works on an out-dir at a time (`validation/.eval_lock`, an `ablations/claims.py`
+One job works on an out-dir at a time (`validation/.eval_lock`, an `editing_dmd/claims.py`
 claim keyed on the SLURM job id, so a requeued job resumes its own lock; hence one
 eval_checkpoints process per SLURM job per out-dir). A job started while another live
 job holds it exits with code 75 and does nothing, so jobs that depend on it (afterok)
@@ -71,7 +71,7 @@ from peft.utils import get_peft_model_state_dict
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import train_editing_dmd as t  # noqa: E402
-from ablations import claims  # noqa: E402
+from editing_dmd import claims  # noqa: E402
 from editing_dmd.checkpointing import load_lora_state_dict, read_checkpoint  # noqa: E402
 from editing_dmd.dataset import load_manifest  # noqa: E402
 from editing_dmd.lora_setup import LoraSettings, attach_lora  # noqa: E402

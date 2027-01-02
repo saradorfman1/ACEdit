@@ -21,7 +21,7 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import eval_checkpoints as ec  # noqa: E402
-from ablations import claims  # noqa: E402
+from editing_dmd import claims  # noqa: E402
 
 ROWS = 2 * 3  # two no-op chains x (edit 0 + 2 edits)
 

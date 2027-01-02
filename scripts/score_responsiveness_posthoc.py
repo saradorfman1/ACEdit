@@ -100,8 +100,8 @@ SCORED_TYPES = {"cycle", "cumulative"}
 class ClipOnly:
     """CLIP alone, deliberately NOT via `load_preservation_models`.
 
-    That loader also builds LPIPS, which this script never calls; on a shared
-    login node the extra network was enough to get the process OOM-killed. The
+    That loader also builds LPIPS, which this script never calls; on a small
+    shared machine the extra network was enough to get the process OOM-killed. The
     checkpoint constant is still imported from `preservation_metrics`, so the
     embedding space stays identical to the CLIP-i2i column these numbers sit
     next to -- that is the part that has to match, not the loader.

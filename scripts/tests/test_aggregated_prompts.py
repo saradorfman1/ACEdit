@@ -211,37 +211,6 @@ class AggregatedPromptTests(unittest.TestCase):
         trainer.validate_args(args)
         self.assertEqual(trainer.build_config(args, torch.bfloat16, (0, .999), (0, .999))["score_prompt_mode"], "aggregated")
 
-    def test_anchor_ablation_cannot_silently_ignore_aggregated_mode(self):
-        # These ablations are standalone scripts with generic `losses` imports.
-        # Isolate their import paths/modules so the two guard tests cannot collide.
-        with patch.object(sys, "path", [str(ROOT / "ablations/anchor_conditioning"), *sys.path]), \
-             patch.dict(sys.modules):
-            sys.modules.pop("losses", None)
-            sys.modules.pop("rollout", None)
-            from ablations.anchor_conditioning import train_anchor
-
-            with patch.object(train_anchor.base, "load_pipes") as load:
-                with self.assertRaisesRegex(ValueError, "use scripts/train_editing_dmd.py"):
-                    train_anchor.main([
-                        "--manifest", str(OUTPUT), "--output-dir", "/tmp/test-aggregate",
-                        "--num-iterations", "0", "--score-prompt-mode", "aggregated",
-                    ])
-                load.assert_not_called()
-
-    def test_local_score_ablation_cannot_silently_ignore_aggregated_mode(self):
-        with patch.object(sys, "path", [str(ROOT / "ablations/local_score_conditioning"), *sys.path]), \
-             patch.dict(sys.modules):
-            sys.modules.pop("losses", None)
-            import train_local
-
-            with patch.object(train_local.base, "main") as main:
-                with self.assertRaisesRegex(ValueError, "use scripts/train_editing_dmd.py"):
-                    train_local.main([
-                        "--manifest", str(OUTPUT), "--output-dir", "/tmp/test-aggregate",
-                        "--num-iterations", "0", "--score-prompt-mode", "aggregated",
-                    ])
-                main.assert_not_called()
-
 
 if __name__ == "__main__":
     unittest.main()

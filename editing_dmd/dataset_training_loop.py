@@ -203,9 +203,6 @@ def run_dataset_training_loop(
     real_guidance_scale: float = 1.0,
     score_prompt_mode: str = "cumulative",
     checkpoint_run_state: Callable[[], dict] | None = None,
-    vae_roundtrip: bool = False,
-    score_history: str = "i0",
-    student_refs: str = "prev",
 ) -> list[DatasetStepLogEntry]:
     """Run `num_iterations` training iterations sourced from `dataset`, one
     `run_training_step` call each. See module docstring for the update
@@ -322,8 +319,6 @@ def run_dataset_training_loop(
                 real_guidance_scale=real_guidance_scale,
                 aggregated_instructions=aggregated_instructions,
                 generator_aggregated_instructions=generator_aggregated_instructions,
-                vae_roundtrip=vae_roundtrip,
-                score_history=score_history, student_refs=student_refs,
             )
 
             # Pure functions of the absolute `iteration` (not a per-call running

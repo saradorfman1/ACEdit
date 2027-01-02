@@ -4,14 +4,11 @@ Two environments: `requirements.txt` for FLUX.2 (training, inference, evaluation
 for FIBO 2.0, whose pipeline needs a newer diffusers. Both are the environments of the paper's runs, on Python 3.12.
 The EdiVal-10 metrics have their own short list (`edival10/README.md`, "Evaluation").
 
-Nothing here assumes a particular cluster: put partitions, accounts and cache locations in your own job scripts.
-
 ## 1. Get a working Python + `uv`
 
 `uv` is a self-contained, user-local package/environment manager: it doesn't
 need root, and it doesn't need a working `pip`/`ensurepip` in your system
-Python (useful if your login node's Python lacks those, which is common on
-managed clusters).
+Python.
 
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
@@ -27,8 +24,7 @@ uv venv --python 3.12 .venv
 source .venv/bin/activate
 ```
 
-Python 3.12 chosen for broad wheel availability across dependencies, not tied
-to any specific cluster's default Python.
+Python 3.12 was chosen for broad wheel availability across the dependencies.
 
 ## 3. Install PyTorch (CUDA build) -- separately, first
 
@@ -45,9 +41,7 @@ failure mode `--extra-index-url` invites. Kept as its own command, separate
 from `requirements.txt`, so it's never pulled into a multi-index solve.
 
 **`cu128` (CUDA 12.8) is not guaranteed to match every GPU driver.** Before
-installing, confirm on an actual allocated GPU node (however your cluster's
-scheduler grants one -- `srun`/`sbatch`/`qsub`/etc., with whatever
-partition/account/QOS your cluster requires):
+installing, check on the machine with the GPU:
 
 ```bash
 nvidia-smi   # check the "CUDA Version" reported here
@@ -80,9 +74,8 @@ hf auth login
 
 Prompts interactively for a token and stores it under `$HF_HOME/token`
 (`$HF_HOME` defaults to `~/.cache/huggingface` if unset -- set it explicitly
-first if you want the cache somewhere else, and make sure any job script that
-runs the scripts exports the *same* `HF_HOME`, or the job won't
-find the stored token).
+first if you want the cache somewhere else, and make sure every process that
+runs the scripts sees the *same* `HF_HOME`, or it won't find the stored token).
 
 Once logged in, `Flux2KleinPipeline.from_pretrained("black-forest-labs/FLUX.2-klein-9B", ...)`
 downloads it automatically on first use into `$HF_HOME/hub/`.

@@ -1,6 +1,6 @@
-"""Tests for ablations/claims.py (standard library only; squeue is stubbed).
+"""Tests for editing_dmd/claims.py (standard library only; squeue is stubbed).
 
-Run with: python ablations/test_claims.py   (or pytest)
+Run with: python scripts/tests/test_claims.py   (or pytest)
 """
 from __future__ import annotations
 
@@ -14,8 +14,8 @@ from contextlib import contextmanager
 from pathlib import Path
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from ablations import claims  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from editing_dmd import claims  # noqa: E402
 
 HOST = socket.gethostname()
 
